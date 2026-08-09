@@ -40,3 +40,5 @@ yarn-error.log*
 /work/
 /.npm-cache/
 /dev-server*.log
+/.pack-tmp/
+/site-build.tar.gz
