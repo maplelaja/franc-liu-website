@@ -7,7 +7,7 @@ export function generateStaticParams() { return Object.keys(viPages).map(slug =>
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const page = viPages[slug];
-  return page ? { title: page.meta, description: page.intro } : {};
+  return page ? { title: { absolute: page.meta }, description: page.intro } : {};
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
