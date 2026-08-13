@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { enPages, firmName, nav, type Language, type PageContent, viPages } from "./content";
+import { alternatePaths, enPages, firmName, nav, type Language, type PageContent, viPages } from "./content";
 
 const primary = "Explore AI Solutions to Aid Enterprises in This World Full of VUCA (Volatility, Uncertainty, Complexity, Ambiguity)";
 const secondary = "Promote Your Growth in Vietnam and South-East Asia";
@@ -10,7 +10,7 @@ const secondary = "Promote Your Growth in Vietnam and South-East Asia";
 function Header({ language }: { language: Language }) {
   const pathname = usePathname();
   const home = language === "vi" ? "/vi" : "/";
-  const switchTo = language === "vi" ? (pathname === "/vi" ? "/" : pathname.replace(/^\/vi/, "")) : (pathname === "/" ? "/vi" : `/vi${pathname}`);
+  const switchTo = alternatePaths[pathname] || (language === "vi" ? "/" : "/vi");
   return (
     <header className="site-header">
       <Link className="brand" href={home} aria-label="Franc Liu home">
@@ -20,7 +20,10 @@ function Header({ language }: { language: Language }) {
       <nav aria-label="Primary navigation">
         {nav[language].map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
       </nav>
-      <Link className="language" href={switchTo}>{language === "vi" ? "EN" : "VI"}</Link>
+      <div className="header-actions">
+        <a className="linkedin-link" href="https://www.linkedin.com/in/francliu/" target="_blank" rel="noreferrer" aria-label="Franc Liu on LinkedIn">LinkedIn <Arrow /></a>
+        <Link className="language" href={switchTo}>{language === "vi" ? "EN" : "VI"}</Link>
+      </div>
     </header>
   );
 }
@@ -55,13 +58,17 @@ export function HomePage({ language }: { language: Language }) {
   const focus = vi ? [
     ["01", "Phát triển tại Việt Nam", "Lựa chọn gia nhập thị trường, quản trị, khả năng vận hành và phối hợp xuyên biên giới.", "/vi/phat-trien-tai-viet-nam"],
     ["02", "Tài chính, M&A & Đầu tư", "Thẩm định, động lực giá trị, tài chính, quản trị sau đầu tư và hỗ trợ quyết định cấp CFO.", "/vi/tai-chinh-ma-dau-tu"],
-    ["03", "AI Forward Deployment", "Từ xác định vấn đề, thí điểm đến tích hợp, kiểm soát và cải tiến liên tục.", "/vi/ai-forward-deployment"],
-    ["04", "Quản trị dữ liệu & AI", "Dữ liệu cá nhân, bảo mật, trách nhiệm, rà soát con người và kiểm soát vận hành.", "/vi/quan-tri-du-lieu-ai"],
+    ["03", "Legal FDE", "Ghi chép thực tiễn về việc đưa AI vào vận hành pháp lý có kiểm soát.", "/vi/legal-fde"],
+    ["04", "Đào tạo AI", "Đào tạo theo vai trò cho chuyên gia pháp lý, thuế và tài chính.", "/vi/dao-tao-ai"],
+    ["05", "Quản trị dữ liệu & AI", "Dữ liệu cá nhân, bảo mật, trách nhiệm, rà soát con người và kiểm soát vận hành.", "/vi/quan-tri-du-lieu-ai"],
+    ["06", "Góc nhìn", "Phân tích về kinh doanh Việt Nam, tài chính, pháp lý và AI phục vụ quyết định.", "/vi/goc-nhin"],
   ] : [
     ["01", "Vietnam Expansion", "Market-entry choices, governance, operating readiness and cross-border coordination.", "/vietnam-expansion"],
     ["02", "Finance, M&A & Investment", "Due diligence, value drivers, financing, governance and CFO-level decision support.", "/finance-ma-investment"],
-    ["03", "AI Forward Deployment", "From problem definition and pilots to integration, controls and continuous improvement.", "/ai-forward-deployment"],
-    ["04", "Data & AI Governance", "Personal data, confidentiality, accountability, human review and operating controls.", "/data-ai-governance"],
+    ["03", "Legal FDE", "Field notes on embedding governed AI into legal operations and professional work.", "/legal-fde"],
+    ["04", "AI Training", "Role-specific learning systems for legal, tax and finance professionals.", "/ai-training"],
+    ["05", "Data & AI Governance", "Personal data, confidentiality, accountability, human review and operating controls.", "/data-ai-governance"],
+    ["06", "Insights", "Decision-oriented analysis across Vietnam business, finance, law and AI.", "/insights"],
   ];
   return (
     <Shell language={language}>
@@ -74,10 +81,11 @@ export function HomePage({ language }: { language: Language }) {
             <Link className="button button--primary" href={vi ? "/vi/giai-phap-ai-doanh-nghiep" : "/ai-enabled-business-solutions"}>{vi ? "Khám phá giải pháp AI cho thế giới VUCA" : primary}<Arrow /></Link>
             <Link className="button button--ghost" href={vi ? "/vi/phat-trien-tai-viet-nam" : "/vietnam-expansion"}>{vi ? "Thúc đẩy tăng trưởng tại Việt Nam và Đông Nam Á" : secondary}<Arrow /></Link>
           </div>
+          <a className="hero-linkedin" href="https://www.linkedin.com/in/francliu/" target="_blank" rel="noreferrer">{vi ? "Kết nối với Franc trên LinkedIn" : "Connect with Franc on LinkedIn"} <Arrow /></a>
         </div>
         <div className="hero-visual" aria-label="Franc Liu professional profile">
           <div className="orb orb--one" /><div className="orb orb--two" />
-          <div className="monogram">FL</div>
+          <img className="hero-photo" src="/franc-liu-speaking.jpg" alt="Franc Liu speaking about Vietnam at a professional event" />
           <div className="credential-card"><span>Senior Partner</span><b>Co-Managing Partner</b><small>Hanoi, Vietnam</small></div>
           <div className="signal"><i /> LAW <i /> FINANCE <i /> AI</div>
         </div>
@@ -99,7 +107,7 @@ export function HomePage({ language }: { language: Language }) {
 
       <section className="section split">
         <div><p className="section-label">AI FOR OPERATIONS</p><h2>{vi ? "AI đi vào quy trình vận hành." : "AI that enters the operating workflow."}</h2></div>
-        <div><p>{vi ? "Giá trị AI không đến từ một màn trình diễn mô hình. Nó đến từ việc tái thiết kế quy trình quanh dữ liệu đáng tin cậy, trách nhiệm của con người, kết quả đo lường được và hệ thống doanh nghiệp đang sử dụng." : "AI value does not come from a model demonstration alone. It comes from redesigning the workflow around reliable inputs, human responsibility, measurable outcomes and the systems people already use."}</p><Link className="text-link" href={vi ? "/vi/giai-phap-ai-doanh-nghiep" : "/ai-enabled-business-solutions"}>{vi ? "Xem giải pháp AI" : "See AI-enabled business solutions"} <Arrow /></Link></div>
+        <div><p>{vi ? "Giá trị AI không đến từ một màn trình diễn mô hình. Nó đến từ việc tái thiết kế quy trình quanh dữ liệu đáng tin cậy, trách nhiệm của con người, kết quả đo lường được và hệ thống doanh nghiệp đang sử dụng." : "AI value does not come from a model demonstration alone. It comes from redesigning the workflow around reliable inputs, human responsibility, measurable outcomes and the systems people already use."}</p><div className="inline-links"><Link className="text-link" href={vi ? "/vi/legal-fde" : "/legal-fde"}>{vi ? "Đọc chuyên mục Legal FDE" : "Read the Legal FDE column"} <Arrow /></Link><Link className="text-link" href={vi ? "/vi/dao-tao-ai" : "/ai-training"}>{vi ? "Xem chương trình đào tạo AI" : "Explore AI training"} <Arrow /></Link></div></div>
       </section>
 
       <section className="firm-band">
@@ -124,6 +132,7 @@ export function DetailPage({ language, content }: { language: Language; content:
     <Shell language={language}>
       <article className="page">
         <header className="page-hero"><p className="eyebrow">{content.eyebrow}</p><h1>{content.title}</h1><p className="lede">{content.intro}</p></header>
+        {content.media && <figure className="page-media"><img src={content.media.src} alt={content.media.alt} /><figcaption>{content.media.caption}</figcaption></figure>}
         <div className="article-grid">
           {content.sections.map((section, index) => <section className="article-section" key={section.heading}><span className="index">{String(index + 1).padStart(2, "0")}</span><div><h2>{section.heading}</h2>{section.body && <p>{section.body}</p>}{section.bullets && <ul>{section.bullets.map(item => <li key={item}>{item}</li>)}</ul>}</div></section>)}
         </div>

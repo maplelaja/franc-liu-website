@@ -5,6 +5,7 @@ export type PageContent = {
   meta: string;
   eyebrow: string;
   intro: string;
+  media?: { src: string; alt: string; caption: string };
   sections: { heading: string; body?: string; bullets?: string[] }[];
   cta?: string;
 };
@@ -16,7 +17,8 @@ export const nav = {
     ["About", "/about-franc-liu"],
     ["Vietnam Expansion", "/vietnam-expansion"],
     ["Finance & M&A", "/finance-ma-investment"],
-    ["AI Solutions", "/ai-enabled-business-solutions"],
+    ["Legal FDE", "/legal-fde"],
+    ["AI Training", "/ai-training"],
     ["Data & AI Governance", "/data-ai-governance"],
     ["Insights", "/insights"],
   ],
@@ -24,11 +26,31 @@ export const nav = {
     ["Giới thiệu", "/vi/gioi-thieu-franc-liu"],
     ["Phát triển tại Việt Nam", "/vi/phat-trien-tai-viet-nam"],
     ["Tài chính & M&A", "/vi/tai-chinh-ma-dau-tu"],
-    ["Giải pháp AI", "/vi/giai-phap-ai-doanh-nghiep"],
+    ["Legal FDE", "/vi/legal-fde"],
+    ["Đào tạo AI", "/vi/dao-tao-ai"],
     ["Quản trị dữ liệu & AI", "/vi/quan-tri-du-lieu-ai"],
     ["Góc nhìn", "/vi/goc-nhin"],
   ],
 } as const;
+
+export const alternatePaths: Record<string, string> = {
+  "/": "/vi",
+  "/about-franc-liu": "/vi/gioi-thieu-franc-liu",
+  "/experience-credentials": "/vi/kinh-nghiem-chung-chi",
+  "/vietnam-expansion": "/vi/phat-trien-tai-viet-nam",
+  "/finance-ma-investment": "/vi/tai-chinh-ma-dau-tu",
+  "/ai-enabled-business-solutions": "/vi/giai-phap-ai-doanh-nghiep",
+  "/ai-forward-deployment": "/vi/ai-forward-deployment",
+  "/legal-fde": "/vi/legal-fde",
+  "/ai-training": "/vi/dao-tao-ai",
+  "/data-ai-governance": "/vi/quan-tri-du-lieu-ai",
+  "/book-publications": "/vi/sach-an-pham",
+  "/insights": "/vi/goc-nhin",
+  "/speaking-media": "/vi/dien-thuyet-dao-tao",
+  "/contact": "/vi/lien-he",
+};
+
+Object.entries({ ...alternatePaths }).forEach(([en, vi]) => { alternatePaths[vi] = en; });
 
 export const enPages: Record<string, PageContent> = {
   "about-franc-liu": {
@@ -36,6 +58,7 @@ export const enPages: Record<string, PageContent> = {
     meta: "About Franc Liu | Law, Finance, Operations & AI in Vietnam",
     eyebrow: "ABOUT FRANC LIU",
     intro: "Franc Liu began in technology, then moved through enterprise leadership, Big Four audit, private equity and cross-border law. That path shapes a practical approach: a legal structure must work with cash flow, governance, systems and people; an AI solution must work with data, security, responsibility and measurable business value.",
+    media: { src: "/franc-liu-speaking.jpg", alt: "Franc Liu speaking at a professional event about Vietnam", caption: "Franc Liu speaking on Vietnam as a destination for Chinese enterprises." },
     sections: [
       { heading: "A technology foundation", body: "Work at Huawei and Motorola created an early understanding of software, products, project delivery and communication between technical and commercial teams." },
       { heading: "A management and investment perspective", body: "Years in core corporate leadership roles, including CFO/COO positions, Big Four audit and PE/VC work built experience with cash, reporting, controls, investment decisions and operating teams." },
@@ -49,6 +72,7 @@ export const enPages: Record<string, PageContent> = {
     meta: "Franc Liu | Experience, Education & Credentials",
     eyebrow: "EXPERIENCE & CREDENTIALS",
     intro: "A multidisciplinary career connecting operating reality with professional judgment.",
+    media: { src: "/franc-liu-usc-alumni.jpg", alt: "Franc Liu with fellow participants at a USC alumni event in Indonesia", caption: "Professional and alumni exchange at a USC event in Indonesia." },
     sections: [
       { heading: "Current roles", bullets: [`${firmName} — Senior Partner & Co-Managing Partner | Hanoi | May 2024–Present`, "Shanghai Winglobal Law Firm — Lawyer, China Practice | June 2023–Present"] },
       { heading: "Career timeline", bullets: ["Flytrum Technology — CFO/COO, 2020–2023", "Hongxin Capital — Private Equity Partner, 2017–2020", "Big Four accounting firm — Audit Manager, 2014–2017", "Unionlight Technology — CFO/COO, 2010–2014", "Motorola China — Product Manager, 2005–2006", "Huawei Technologies — Software Engineer/Project Manager, 2001–2005"] },
@@ -62,6 +86,7 @@ export const enPages: Record<string, PageContent> = {
     meta: "Vietnam Expansion Strategy | Franc Liu",
     eyebrow: "VIETNAM EXPANSION",
     intro: "Investment scope, entity structure, location, licensing, funding, tax, employment, data, supply chain, contracts and management authority must work as one operating design.",
+    media: { src: "/franc-liu-abnr-visit.jpg", alt: "Franc Liu and colleagues during a professional exchange visit at ABNR Counselors at Law", caption: "Cross-border professional exchange visit at ABNR Counselors at Law." },
     sections: [
       { heading: "Typical questions", bullets: ["New entity, acquisition, partnership or staged commercial presence?", "Which assumptions on scope, location, capital and timing must be tested before filing?", "How should headquarters retain control without paralyzing Vietnam operations?", "Which risks change the investment case?", "What must happen before land, hiring, systems or customer commitments?"] },
       { heading: "Working method", bullets: ["Define the objective and decision owners", "Build a legal–finance–operations issue map", "Separate the critical path from parallel and later-stage work", "Identify assumptions requiring Vietnam-law or specialist verification", "Translate conclusions into responsibilities, documents and milestones", "Maintain an update and escalation process after launch"] },
@@ -103,6 +128,34 @@ export const enPages: Record<string, PageContent> = {
       { heading: "What a credible pilot needs", bullets: ["A named business owner and bounded workflow", "Approved data, baseline and test set", "Human review and escalation", "Failure and stop criteria", "A decision date for production, redesign or termination"] },
       { heading: "What this is not", body: "It is not the sale of an API key, a generic chatbot installation or a promise that private deployment eliminates risk. Architecture follows business and governance requirements." },
     ],
+  },
+  "legal-fde": {
+    title: "Legal Forward Deployed Engineering: embed AI into the work, not beside it.",
+    meta: "Legal FDE & AI-Enabled Legal Operations | Franc Liu",
+    eyebrow: "LEGAL FDE · FIELD NOTES",
+    intro: "Legal FDE brings product, engineering and legal-operations thinking into the real workflow. The objective is not an isolated chatbot. It is a governed operating system in which people, knowledge, matters, tasks, client communication and management information work together.",
+    sections: [
+      { heading: "What Legal FDE means", body: "A forward-deployed approach starts inside the organization. It maps how work is actually performed, identifies exceptions and decision rights, then iterates with lawyers, users and managers until the workflow is usable, reviewable and accountable." },
+      { heading: "Current internal pilot", bullets: ["Matter management", "Knowledge management", "Task coordination", "Client updates", "Time tracking and operational analytics"] },
+      { heading: "Operating principles", bullets: ["Qualified professionals retain judgment and final approval", "Confidential and personal data follow approved handling rules", "Sources, versions and changes remain traceable", "Testing covers normal cases, exceptions and failure modes", "Adoption and management routines are designed with the technology"] },
+      { heading: "This column will grow through field notes", bullets: ["Workflow mapping and legal-operations design", "Knowledge reuse and quality control", "Evaluation, human review and audit trails", "Matter economics and operational analytics", "Lessons from internal pilots and controlled deployment"] },
+      { heading: "Current boundary", body: "The product described here is under development and in internal law-firm use. It is not presented as an autonomous legal-advice system or as a generally available public product. Future implementation work will be separately scoped when the relevant product, data and contracting arrangements are ready." },
+    ],
+    cta: "Follow the Legal FDE column and discuss professional collaboration",
+  },
+  "ai-training": {
+    title: "Responsible AI training for legal, tax and finance professionals.",
+    meta: "AI Training for Legal, Tax & Finance Professionals | Franc Liu",
+    eyebrow: "AI TRAINING",
+    intro: "These programs teach controlled, repeatable AI workflows rather than dependence on a particular tool brand. Franc Liu designs the professional framework and works with a Vietnam-based lecturer or facilitator for local-language delivery and application.",
+    sections: [
+      { heading: "Who the programs serve", bullets: ["Lawyers and law-firm managers", "In-house legal teams", "Tax, accounting and audit professionals", "CFOs, finance directors and finance teams", "Other professional-service organizations"] },
+      { heading: "Core learning modules", bullets: ["Selecting suitable and prohibited use cases", "Breaking professional work into reviewable workflows", "Instruction design and source preparation", "Source, date, jurisdiction and version verification", "Confidentiality, personal data and access controls", "Hallucination, bias and failure-mode review", "Human approval, responsibility and internal AI policy"] },
+      { heading: "Delivery model", body: "Franc is responsible for the professional framework, cross-disciplinary cases and core-content review. A Vietnam-based lecturer or facilitator supports Vietnamese delivery, local expression, learner interaction and appropriate local review." },
+      { heading: "Data rule for practical exercises", body: "Exercises use simulated, public or anonymized information. Participants should not place client information, personal data or confidential documents into an AI system that their organization has not approved." },
+      { heading: "Professional boundary", body: "Training develops professional capability and operating processes. It does not constitute legal, tax, accounting or investment advice for a specific matter and does not award an unrecognized professional qualification." },
+    ],
+    cta: "Discuss an AI training or institutional program",
   },
   "data-ai-governance": {
     title: "Responsible AI requires an operating model for data, decisions and accountability.",
@@ -168,6 +221,7 @@ export const viPages: Record<string, PageContent> = {
     meta: "Giới thiệu Franc Liu | Pháp lý, tài chính, vận hành & AI",
     eyebrow: "GIỚI THIỆU FRANC LIU",
     intro: "Franc Liu bắt đầu sự nghiệp trong lĩnh vực công nghệ, sau đó tích lũy kinh nghiệm lãnh đạo doanh nghiệp, kiểm toán Big Four, đầu tư PE/VC và pháp lý xuyên biên giới. Vì vậy, ông tiếp cận mỗi vấn đề từ cả góc độ quyết định và triển khai.",
+    media: { src: "/franc-liu-speaking.jpg", alt: "Franc Liu phát biểu tại một sự kiện chuyên môn về Việt Nam", caption: "Franc Liu trình bày về Việt Nam như một điểm đến của doanh nghiệp Trung Quốc." },
     sections: [
       { heading: "Nền tảng công nghệ", body: "Kinh nghiệm tại Huawei và Motorola giúp Franc hiểu phần mềm, sản phẩm, quản lý dự án và sự phối hợp giữa đội ngũ kỹ thuật với kinh doanh." },
       { heading: "Góc nhìn quản trị và đầu tư", body: "Nhiều năm đảm nhiệm các vị trí lãnh đạo cốt lõi, bao gồm CFO/COO, cùng kinh nghiệm Big Four và PE/VC giúp ông hiểu dòng tiền, báo cáo, kiểm soát, đầu tư và vận hành." },
@@ -180,6 +234,7 @@ export const viPages: Record<string, PageContent> = {
     meta: "Franc Liu | Kinh nghiệm, học vấn & chứng chỉ",
     eyebrow: "KINH NGHIỆM & CHỨNG CHỈ",
     intro: "Một lộ trình nghề nghiệp đa ngành kết nối thực tiễn vận hành với phán đoán chuyên môn.",
+    media: { src: "/franc-liu-usc-alumni.jpg", alt: "Franc Liu cùng những người tham dự một sự kiện cựu sinh viên USC tại Indonesia", caption: "Giao lưu nghề nghiệp và cựu sinh viên tại một sự kiện USC ở Indonesia." },
     sections: [
       { heading: "Vai trò hiện tại", bullets: [`${firmName} — Luật sư thành viên cao cấp & Đồng Luật sư điều hành | 05/2024–nay`, "Shanghai Winglobal Law Firm — Lawyer, China Practice | 06/2023–nay"] },
       { heading: "Lộ trình nghề nghiệp", bullets: ["Flytrum Technology — CFO/COO, 2020–2023", "Hongxin Capital — Private Equity Partner, 2017–2020", "Big Four — Audit Manager, 2014–2017", "Unionlight Technology — CFO/COO, 2010–2014", "Motorola China — Product Manager, 2005–2006", "Huawei Technologies — Software Engineer/Project Manager, 2001–2005"] },
@@ -192,6 +247,7 @@ export const viPages: Record<string, PageContent> = {
     meta: "Chiến lược phát triển tại Việt Nam | Franc Liu",
     eyebrow: "PHÁT TRIỂN TẠI VIỆT NAM",
     intro: "Phạm vi đầu tư, cơ cấu pháp nhân, địa điểm, giấy phép, vốn, thuế, lao động, dữ liệu, chuỗi cung ứng và thẩm quyền quản lý phải tạo thành một thiết kế vận hành thống nhất.",
+    media: { src: "/franc-liu-abnr-visit.jpg", alt: "Franc Liu và các đồng nghiệp trong chuyến giao lưu nghề nghiệp tại ABNR Counselors at Law", caption: "Chuyến giao lưu nghề nghiệp xuyên biên giới tại ABNR Counselors at Law." },
     sections: [
       { heading: "Câu hỏi trọng tâm", bullets: ["Thành lập mới, mua lại, hợp tác hay hiện diện thương mại theo giai đoạn?", "Giả định nào phải kiểm chứng trước khi nộp hồ sơ?", "Trụ sở chính kiểm soát thế nào mà không làm tê liệt hoạt động tại Việt Nam?", "Rủi ro nào làm thay đổi phương án đầu tư?"] },
       { heading: "Phương pháp", bullets: ["Xác định mục tiêu và người ra quyết định", "Lập bản đồ pháp lý–tài chính–vận hành", "Phân biệt đường găng và công việc song song", "Xác minh các giả định chuyên môn", "Chuyển kết luận thành trách nhiệm, tài liệu và mốc triển khai"] },
@@ -231,6 +287,34 @@ export const viPages: Record<string, PageContent> = {
       { heading: "Bảy giai đoạn", bullets: ["Khám phá với lãnh đạo", "Lập bản đồ quy trình và dữ liệu", "Ưu tiên tình huống sử dụng", "Nguyên mẫu và đánh giá", "Kiến trúc và tích hợp", "Quản trị, an ninh và kiểm soát con người", "Áp dụng, giám sát và cải tiến liên tục"] },
       { heading: "Một thí điểm đáng tin cậy", bullets: ["Chủ sở hữu nghiệp vụ rõ ràng", "Quy trình có ranh giới và dữ liệu được phê duyệt", "Bộ kiểm thử và rà soát của con người", "Tiêu chí dừng", "Ngày quyết định triển khai, thiết kế lại hoặc chấm dứt"] },
     ],
+  },
+  "legal-fde": {
+    title: "Legal Forward Deployed Engineering: đưa AI vào chính quy trình làm việc.",
+    meta: "Legal FDE và vận hành pháp lý ứng dụng AI | Franc Liu",
+    eyebrow: "LEGAL FDE · GHI CHÉP THỰC TIỄN",
+    intro: "Legal FDE kết nối tư duy sản phẩm, kỹ thuật và vận hành pháp lý trong quy trình thực tế. Mục tiêu không phải một chatbot đứng ngoài công việc, mà là một hệ thống có quản trị kết nối con người, tri thức, vụ việc, nhiệm vụ, cập nhật khách hàng và thông tin quản lý.",
+    sections: [
+      { heading: "Legal FDE là gì", body: "Cách tiếp cận forward-deployed bắt đầu bên trong tổ chức: lập bản đồ công việc thực tế, nhận diện ngoại lệ và quyền quyết định, sau đó cải tiến cùng luật sư, người dùng và nhà quản lý cho đến khi quy trình có thể sử dụng, rà soát và quy trách nhiệm." },
+      { heading: "Thử nghiệm nội bộ hiện nay", bullets: ["Quản lý vụ việc", "Quản lý tri thức", "Điều phối nhiệm vụ", "Cập nhật khách hàng", "Theo dõi thời gian và phân tích vận hành"] },
+      { heading: "Nguyên tắc vận hành", bullets: ["Chuyên gia đủ điều kiện giữ quyền phán đoán và phê duyệt cuối cùng", "Dữ liệu mật và dữ liệu cá nhân tuân theo quy trình được phê duyệt", "Nguồn, phiên bản và thay đổi có thể truy xuất", "Kiểm thử bao gồm trường hợp thông thường, ngoại lệ và lỗi", "Thiết kế công nghệ đi cùng việc áp dụng và quản trị"] },
+      { heading: "Nội dung sẽ được bổ sung", bullets: ["Lập bản đồ quy trình và thiết kế vận hành pháp lý", "Tái sử dụng tri thức và kiểm soát chất lượng", "Đánh giá, rà soát con người và nhật ký kiểm toán", "Hiệu quả vụ việc và phân tích vận hành", "Bài học từ thử nghiệm nội bộ và triển khai có kiểm soát"] },
+      { heading: "Giới hạn hiện tại", body: "Sản phẩm đang được phát triển và thử nghiệm nội bộ tại công ty luật. Sản phẩm không được giới thiệu như hệ thống tự động đưa ra ý kiến pháp lý hoặc một sản phẩm công khai đã sẵn sàng cho mọi tổ chức." },
+    ],
+    cta: "Theo dõi chuyên mục Legal FDE và trao đổi hợp tác chuyên môn",
+  },
+  "dao-tao-ai": {
+    title: "Đào tạo ứng dụng AI có trách nhiệm cho chuyên gia pháp lý, thuế và tài chính.",
+    meta: "Đào tạo AI cho pháp lý, thuế và tài chính | Franc Liu",
+    eyebrow: "ĐÀO TẠO AI",
+    intro: "Chương trình tập trung vào quy trình AI có kiểm soát và có thể lặp lại, không phụ thuộc vào một thương hiệu công cụ cụ thể. Franc Liu thiết kế khung chuyên môn và phối hợp với giảng viên hoặc người điều phối tại Việt Nam để triển khai bằng tiếng Việt.",
+    sections: [
+      { heading: "Đối tượng", bullets: ["Luật sư và nhà quản lý công ty luật", "Bộ phận pháp chế doanh nghiệp", "Chuyên gia thuế, kế toán và kiểm toán", "CFO, giám đốc tài chính và đội ngũ tài chính", "Các tổ chức dịch vụ chuyên nghiệp khác"] },
+      { heading: "Nội dung cốt lõi", bullets: ["Lựa chọn tình huống sử dụng phù hợp và bị cấm", "Chia công việc chuyên môn thành quy trình có thể rà soát", "Thiết kế chỉ dẫn và chuẩn bị nguồn", "Kiểm chứng nguồn, thời điểm, hệ thống pháp luật và phiên bản", "Bảo mật, dữ liệu cá nhân và phân quyền", "Rà soát thông tin sai, thiên lệch và tình huống lỗi", "Phê duyệt của con người, trách nhiệm và quy chế AI nội bộ"] },
+      { heading: "Mô hình triển khai", body: "Franc chịu trách nhiệm về khung chuyên môn, tình huống liên ngành và rà soát nội dung cốt lõi. Giảng viên hoặc người điều phối tại Việt Nam hỗ trợ trình bày bằng tiếng Việt, điều chỉnh ngôn ngữ, tương tác với học viên và rà soát nội dung địa phương phù hợp." },
+      { heading: "Quy tắc dữ liệu", body: "Bài tập sử dụng dữ liệu mô phỏng, công khai hoặc đã được ẩn danh. Học viên không đưa thông tin khách hàng, dữ liệu cá nhân hoặc tài liệu mật vào hệ thống AI chưa được tổ chức phê duyệt." },
+      { heading: "Giới hạn nghề nghiệp", body: "Chương trình nhằm phát triển năng lực và quy trình làm việc; không phải ý kiến pháp lý, thuế, kế toán hoặc đầu tư cho một vụ việc cụ thể và không cấp chứng chỉ nghề nghiệp chưa được công nhận." },
+    ],
+    cta: "Trao đổi về chương trình đào tạo AI cho tổ chức",
   },
   "quan-tri-du-lieu-ai": {
     title: "AI có trách nhiệm cần mô hình vận hành cho dữ liệu, quyết định và trách nhiệm giải trình.",
