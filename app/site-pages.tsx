@@ -58,15 +58,15 @@ export function HomePage({ language }: { language: Language }) {
   const focus = vi ? [
     ["01", "Phát triển tại Việt Nam", "Lựa chọn gia nhập thị trường, quản trị, khả năng vận hành và phối hợp xuyên biên giới.", "/vi/phat-trien-tai-viet-nam"],
     ["02", "Tài chính, M&A & Đầu tư", "Thẩm định, động lực giá trị, tài chính, quản trị sau đầu tư và hỗ trợ quyết định cấp CFO.", "/vi/tai-chinh-ma-dau-tu"],
-    ["03", "Legal FDE", "Ghi chép thực tiễn về việc đưa AI vào vận hành pháp lý có kiểm soát.", "/vi/legal-fde"],
-    ["04", "Đào tạo AI", "Đào tạo theo vai trò cho chuyên gia pháp lý, thuế và tài chính.", "/vi/dao-tao-ai"],
+    ["03", "AI FDE", "Ghi chép thực tiễn về việc đưa AI từ thí điểm vào quy trình vận hành có kiểm soát.", "/vi/ai-forward-deployment"],
+    ["04", "Đào tạo AI / Nội bộ", "Đào tạo theo vai trò và chương trình riêng cho đội ngũ pháp lý, thuế, tài chính và dịch vụ chuyên nghiệp.", "/vi/dao-tao-ai"],
     ["05", "Quản trị dữ liệu & AI", "Dữ liệu cá nhân, bảo mật, trách nhiệm, rà soát con người và kiểm soát vận hành.", "/vi/quan-tri-du-lieu-ai"],
     ["06", "Góc nhìn", "Phân tích về kinh doanh Việt Nam, tài chính, pháp lý và AI phục vụ quyết định.", "/vi/goc-nhin"],
   ] : [
     ["01", "Vietnam Expansion", "Market-entry choices, governance, operating readiness and cross-border coordination.", "/vietnam-expansion"],
     ["02", "Finance, M&A & Investment", "Due diligence, value drivers, financing, governance and CFO-level decision support.", "/finance-ma-investment"],
-    ["03", "Legal FDE", "Field notes on embedding governed AI into legal operations and professional work.", "/legal-fde"],
-    ["04", "AI Training", "Role-specific learning systems for legal, tax and finance professionals.", "/ai-training"],
+    ["03", "AI FDE", "Field notes on moving AI from controlled pilots into real operating workflows.", "/ai-forward-deployment"],
+    ["04", "AI Training / In-house", "Role-specific learning and tailored programs for legal, tax, finance and professional-service teams.", "/ai-training"],
     ["05", "Data & AI Governance", "Personal data, confidentiality, accountability, human review and operating controls.", "/data-ai-governance"],
     ["06", "Insights", "Decision-oriented analysis across Vietnam business, finance, law and AI.", "/insights"],
   ];
@@ -107,7 +107,7 @@ export function HomePage({ language }: { language: Language }) {
 
       <section className="section split">
         <div><p className="section-label">AI FOR OPERATIONS</p><h2>{vi ? "AI đi vào quy trình vận hành." : "AI that enters the operating workflow."}</h2></div>
-        <div><p>{vi ? "Giá trị AI không đến từ một màn trình diễn mô hình. Nó đến từ việc tái thiết kế quy trình quanh dữ liệu đáng tin cậy, trách nhiệm của con người, kết quả đo lường được và hệ thống doanh nghiệp đang sử dụng." : "AI value does not come from a model demonstration alone. It comes from redesigning the workflow around reliable inputs, human responsibility, measurable outcomes and the systems people already use."}</p><div className="inline-links"><Link className="text-link" href={vi ? "/vi/legal-fde" : "/legal-fde"}>{vi ? "Đọc chuyên mục Legal FDE" : "Read the Legal FDE column"} <Arrow /></Link><Link className="text-link" href={vi ? "/vi/dao-tao-ai" : "/ai-training"}>{vi ? "Xem chương trình đào tạo AI" : "Explore AI training"} <Arrow /></Link></div></div>
+        <div><p>{vi ? "Giá trị AI không đến từ một màn trình diễn mô hình. Nó đến từ việc tái thiết kế quy trình quanh dữ liệu đáng tin cậy, trách nhiệm của con người, kết quả đo lường được và hệ thống doanh nghiệp đang sử dụng." : "AI value does not come from a model demonstration alone. It comes from redesigning the workflow around reliable inputs, human responsibility, measurable outcomes and the systems people already use."}</p><div className="inline-links"><Link className="text-link" href={vi ? "/vi/ai-forward-deployment" : "/ai-forward-deployment"}>{vi ? "Đọc chuyên mục AI FDE" : "Read the AI FDE column"} <Arrow /></Link><Link className="text-link" href={vi ? "/vi/dao-tao-ai" : "/ai-training"}>{vi ? "Xem đào tạo AI / nội bộ" : "Explore AI training / in-house programs"} <Arrow /></Link></div></div>
       </section>
 
       <section className="firm-band">
@@ -136,6 +136,7 @@ export function DetailPage({ language, content }: { language: Language; content:
         <div className="article-grid">
           {content.sections.map((section, index) => <section className="article-section" key={section.heading}><span className="index">{String(index + 1).padStart(2, "0")}</span><div><h2>{section.heading}</h2>{section.body && <p>{section.body}</p>}{section.bullets && <ul>{section.bullets.map(item => <li key={item}>{item}</li>)}</ul>}</div></section>)}
         </div>
+        {content.relatedLinks && <div className="page-related inline-links">{content.relatedLinks.map(link => <Link className="text-link" href={link.href} key={link.href}>{link.label} <Arrow /></Link>)}</div>}
         {content.cta && <div className="page-cta"><h2>{content.cta}</h2><a className="button button--primary" href={href}>{language === "vi" ? "Tiếp tục" : "Continue"}<Arrow /></a></div>}
       </article>
     </Shell>

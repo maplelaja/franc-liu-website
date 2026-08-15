@@ -73,6 +73,7 @@ h1 { margin:0; max-width:1000px; font-size:clamp(46px,6vw,88px); line-height:1.0
 .page-media img { display:block; width:100%; max-height:680px; object-fit:cover; object-position:center; border-radius:2px 34px 2px 34px; box-shadow:0 24px 70px rgba(16,28,44,.14); }
 .page-media figcaption { margin-top:14px; color:var(--muted); font-size:12px; line-height:1.6; }
 .article-grid { max-width:1220px; margin:auto; padding:60px 24px 120px; }
+.page-related { max-width:1220px; margin:-72px auto 72px; padding:0 24px; }
 .article-section { display:grid; grid-template-columns:90px 1fr; gap:30px; padding:50px 0; border-bottom:1px solid var(--line); }
 .article-section .index { color:var(--blue); font:800 11px var(--font-display); letter-spacing:.16em; padding-top:9px; }
 .article-section h2 { margin:0 0 22px; font-size:clamp(27px,3.5vw,48px); letter-spacing:-.04em; }

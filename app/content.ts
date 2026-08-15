@@ -7,6 +7,7 @@ export type PageContent = {
   intro: string;
   media?: { src: string; alt: string; caption: string };
   sections: { heading: string; body?: string; bullets?: string[] }[];
+  relatedLinks?: { label: string; href: string }[];
   cta?: string;
 };
 
@@ -17,8 +18,8 @@ export const nav = {
     ["About", "/about-franc-liu"],
     ["Vietnam Expansion", "/vietnam-expansion"],
     ["Finance & M&A", "/finance-ma-investment"],
-    ["Legal FDE", "/legal-fde"],
-    ["AI Training", "/ai-training"],
+    ["AI FDE", "/ai-forward-deployment"],
+    ["AI Training / In-house", "/ai-training"],
     ["Data & AI Governance", "/data-ai-governance"],
     ["Insights", "/insights"],
   ],
@@ -26,8 +27,8 @@ export const nav = {
     ["Giới thiệu", "/vi/gioi-thieu-franc-liu"],
     ["Phát triển tại Việt Nam", "/vi/phat-trien-tai-viet-nam"],
     ["Tài chính & M&A", "/vi/tai-chinh-ma-dau-tu"],
-    ["Legal FDE", "/vi/legal-fde"],
-    ["Đào tạo AI", "/vi/dao-tao-ai"],
+    ["AI FDE", "/vi/ai-forward-deployment"],
+    ["Đào tạo AI / Nội bộ", "/vi/dao-tao-ai"],
     ["Quản trị dữ liệu & AI", "/vi/quan-tri-du-lieu-ai"],
     ["Góc nhìn", "/vi/goc-nhin"],
   ],
@@ -119,15 +120,24 @@ export const enPages: Record<string, PageContent> = {
     cta: "Explore AI Solutions to Aid Enterprises in This World Full of VUCA (Volatility, Uncertainty, Complexity, Ambiguity)",
   },
   "ai-forward-deployment": {
-    title: "From demonstration to operating capability.",
-    meta: "AI Forward Deployment & Workflow Transformation | Franc Liu",
-    eyebrow: "FORWARD DEPLOYMENT",
-    intro: "Forward Deployment connects business owners, users, data, models, systems and governance. It is iterative because the real process, exceptions and adoption barriers only become visible in daily operations.",
+    title: "AI FDE: from demonstration to operating capability.",
+    meta: "AI FDE & Workflow Transformation | Franc Liu",
+    eyebrow: "AI FDE · FIELD NOTES",
+    intro: "AI Forward Deployed Engineering (AI FDE) connects business owners, professional users, data, models, systems and governance inside the real workflow. It is iterative because exceptions, decision rights and adoption barriers become visible only in daily operations.",
     sections: [
+      { heading: "What AI FDE means", body: "An AI FDE engagement begins with a bounded business problem, maps how work is actually performed, builds and evaluates a controlled workflow, and iterates with the people responsible for the outcome. The objective is a usable operating capability—not a model demonstration or generic chatbot." },
+      { heading: "Current development focus", body: "Franc is developing an AI product in internal law-firm testing. The current scope includes matter management, knowledge management, task coordination, client updates, time tracking and operational analytics. The work provides a practical environment for testing professional controls, adoption and measurable operating value." },
+      { heading: "Future users and delivery model", bullets: ["Other law firms and in-house legal departments", "Tax, accounting, audit and other professional-service organizations", "Internal tools adapted to the organization’s workflow", "Advisory plus controlled implementation and deployment"] },
       { heading: "Seven stages", bullets: ["Executive discovery", "Workflow and data mapping", "Use-case prioritization", "Prototype and evaluation", "Deployment architecture and integration", "Governance, security and human controls", "Adoption, monitoring and continuous improvement"] },
       { heading: "What a credible pilot needs", bullets: ["A named business owner and bounded workflow", "Approved data, baseline and test set", "Human review and escalation", "Failure and stop criteria", "A decision date for production, redesign or termination"] },
-      { heading: "What this is not", body: "It is not the sale of an API key, a generic chatbot installation or a promise that private deployment eliminates risk. Architecture follows business and governance requirements." },
+      { heading: "Column roadmap", bullets: ["Workflow mapping and exception design", "Evaluation sets, human review and audit trails", "Knowledge systems and source traceability", "Integration, permissions and change management", "Adoption, operating metrics and lessons from controlled pilots", "Legal FDE and other professional-service use cases"] },
+      { heading: "Current boundary", body: "The product remains under internal testing. This page introduces the development direction and field-learning agenda; it does not present a generally available software product or an autonomous professional-advice system. External work will be separately scoped when the relevant product, data, security and contracting arrangements are ready." },
     ],
+    relatedLinks: [
+      { label: "Read the Legal FDE field notes", href: "/legal-fde" },
+      { label: "Explore AI training and in-house programs", href: "/ai-training" },
+    ],
+    cta: "Follow the AI FDE column or discuss a bounded workflow assessment",
   },
   "legal-fde": {
     title: "Legal Forward Deployed Engineering: embed AI into the work, not beside it.",
@@ -144,18 +154,23 @@ export const enPages: Record<string, PageContent> = {
     cta: "Follow the Legal FDE column and discuss professional collaboration",
   },
   "ai-training": {
-    title: "Responsible AI training for legal, tax and finance professionals.",
-    meta: "AI Training for Legal, Tax & Finance Professionals | Franc Liu",
-    eyebrow: "AI TRAINING",
-    intro: "These programs teach controlled, repeatable AI workflows rather than dependence on a particular tool brand. Franc Liu designs the professional framework and works with a Vietnam-based lecturer or facilitator for local-language delivery and application.",
+    title: "Responsible AI training and tailored in-house programs for professional teams.",
+    meta: "AI Training & In-house Programs for Professional Teams | Franc Liu",
+    eyebrow: "AI TRAINING · IN-HOUSE PROGRAMS",
+    intro: "These programs teach controlled, repeatable AI workflows rather than dependence on a particular tool brand. Public courses build shared capability; tailored in-house programs connect the same principles to an organization’s roles, policies, approved data and priority workflows. Franc Liu designs the professional framework and works with a Vietnam-based lecturer or facilitator for local-language delivery and application.",
     sections: [
       { heading: "Who the programs serve", bullets: ["Lawyers and law-firm managers", "In-house legal teams", "Tax, accounting and audit professionals", "CFOs, finance directors and finance teams", "Other professional-service organizations"] },
       { heading: "Core learning modules", bullets: ["Selecting suitable and prohibited use cases", "Breaking professional work into reviewable workflows", "Instruction design and source preparation", "Source, date, jurisdiction and version verification", "Confidentiality, personal data and access controls", "Hallucination, bias and failure-mode review", "Human approval, responsibility and internal AI policy"] },
+      { heading: "Available formats", bullets: ["Executive or partner briefing", "Role-based team workshop", "Multi-session capability program", "Workflow clinic using simulated or approved materials", "Train-the-trainer and internal champion program", "In-house policy, playbook and adoption workshop"] },
       { heading: "Delivery model", body: "Franc is responsible for the professional framework, cross-disciplinary cases and core-content review. A Vietnam-based lecturer or facilitator supports Vietnamese delivery, local expression, learner interaction and appropriate local review." },
       { heading: "Data rule for practical exercises", body: "Exercises use simulated, public or anonymized information. Participants should not place client information, personal data or confidential documents into an AI system that their organization has not approved." },
       { heading: "Professional boundary", body: "Training develops professional capability and operating processes. It does not constitute legal, tax, accounting or investment advice for a specific matter and does not award an unrecognized professional qualification." },
     ],
-    cta: "Discuss an AI training or institutional program",
+    relatedLinks: [
+      { label: "Follow the AI FDE field notes", href: "/ai-forward-deployment" },
+      { label: "See the Legal FDE application", href: "/legal-fde" },
+    ],
+    cta: "Discuss an AI training course or tailored in-house program",
   },
   "data-ai-governance": {
     title: "Responsible AI requires an operating model for data, decisions and accountability.",
@@ -279,14 +294,24 @@ export const viPages: Record<string, PageContent> = {
     cta: "Khám phá giải pháp AI giúp doanh nghiệp thích ứng trong thế giới VUCA",
   },
   "ai-forward-deployment": {
-    title: "Từ trình diễn đến năng lực vận hành.",
-    meta: "AI Forward Deployment & chuyển đổi quy trình | Franc Liu",
-    eyebrow: "FORWARD DEPLOYMENT",
-    intro: "Forward Deployment kết nối chủ sở hữu nghiệp vụ, người dùng, dữ liệu, mô hình, hệ thống và quản trị trong một vòng lặp triển khai thực tế.",
+    title: "AI FDE: từ trình diễn đến năng lực vận hành.",
+    meta: "AI FDE & chuyển đổi quy trình | Franc Liu",
+    eyebrow: "AI FDE · GHI CHÉP THỰC TIỄN",
+    intro: "AI Forward Deployed Engineering (AI FDE) kết nối chủ sở hữu nghiệp vụ, người dùng chuyên môn, dữ liệu, mô hình, hệ thống và quản trị ngay trong quy trình thực tế. Cách làm mang tính lặp vì ngoại lệ, quyền quyết định và rào cản áp dụng chỉ bộc lộ trong vận hành hằng ngày.",
     sections: [
+      { heading: "AI FDE là gì", body: "Một dự án AI FDE bắt đầu từ vấn đề nghiệp vụ có ranh giới rõ ràng, lập bản đồ công việc thực tế, xây dựng và đánh giá quy trình có kiểm soát, sau đó cải tiến cùng những người chịu trách nhiệm về kết quả. Mục tiêu là năng lực vận hành có thể sử dụng—không phải trình diễn mô hình hay chatbot chung chung." },
+      { heading: "Trọng tâm phát triển hiện nay", body: "Franc đang phát triển một sản phẩm AI được thử nghiệm nội bộ tại công ty luật. Phạm vi hiện nay gồm quản lý vụ việc, quản lý tri thức, điều phối nhiệm vụ, cập nhật khách hàng, theo dõi thời gian và phân tích vận hành. Đây là môi trường thực tế để kiểm thử kiểm soát chuyên môn, mức độ áp dụng và giá trị vận hành có thể đo lường." },
+      { heading: "Người dùng tương lai và mô hình triển khai", bullets: ["Các công ty luật và bộ phận pháp chế doanh nghiệp", "Tổ chức thuế, kế toán, kiểm toán và dịch vụ chuyên nghiệp khác", "Công cụ nội bộ được điều chỉnh theo quy trình của tổ chức", "Tư vấn kết hợp triển khai và đưa vào vận hành có kiểm soát"] },
       { heading: "Bảy giai đoạn", bullets: ["Khám phá với lãnh đạo", "Lập bản đồ quy trình và dữ liệu", "Ưu tiên tình huống sử dụng", "Nguyên mẫu và đánh giá", "Kiến trúc và tích hợp", "Quản trị, an ninh và kiểm soát con người", "Áp dụng, giám sát và cải tiến liên tục"] },
       { heading: "Một thí điểm đáng tin cậy", bullets: ["Chủ sở hữu nghiệp vụ rõ ràng", "Quy trình có ranh giới và dữ liệu được phê duyệt", "Bộ kiểm thử và rà soát của con người", "Tiêu chí dừng", "Ngày quyết định triển khai, thiết kế lại hoặc chấm dứt"] },
+      { heading: "Lộ trình nội dung chuyên mục", bullets: ["Lập bản đồ quy trình và thiết kế ngoại lệ", "Bộ đánh giá, rà soát của con người và nhật ký kiểm toán", "Hệ thống tri thức và khả năng truy xuất nguồn", "Tích hợp, phân quyền và quản lý thay đổi", "Áp dụng, chỉ số vận hành và bài học từ thí điểm có kiểm soát", "Legal FDE và các tình huống dịch vụ chuyên nghiệp khác"] },
+      { heading: "Giới hạn hiện tại", body: "Sản phẩm vẫn đang trong giai đoạn thử nghiệm nội bộ. Trang này giới thiệu hướng phát triển và chương trình ghi chép thực tiễn; không giới thiệu một phần mềm đã phổ biến rộng rãi hoặc hệ thống tự động đưa ra ý kiến chuyên môn. Dịch vụ bên ngoài sẽ được xác định phạm vi riêng khi các điều kiện về sản phẩm, dữ liệu, bảo mật và hợp đồng đã sẵn sàng." },
     ],
+    relatedLinks: [
+      { label: "Đọc ghi chép Legal FDE", href: "/vi/legal-fde" },
+      { label: "Khám phá đào tạo AI và chương trình nội bộ", href: "/vi/dao-tao-ai" },
+    ],
+    cta: "Theo dõi chuyên mục AI FDE hoặc trao đổi về đánh giá một quy trình cụ thể",
   },
   "legal-fde": {
     title: "Legal Forward Deployed Engineering: đưa AI vào chính quy trình làm việc.",
@@ -303,18 +328,23 @@ export const viPages: Record<string, PageContent> = {
     cta: "Theo dõi chuyên mục Legal FDE và trao đổi hợp tác chuyên môn",
   },
   "dao-tao-ai": {
-    title: "Đào tạo ứng dụng AI có trách nhiệm cho chuyên gia pháp lý, thuế và tài chính.",
-    meta: "Đào tạo AI cho pháp lý, thuế và tài chính | Franc Liu",
-    eyebrow: "ĐÀO TẠO AI",
-    intro: "Chương trình tập trung vào quy trình AI có kiểm soát và có thể lặp lại, không phụ thuộc vào một thương hiệu công cụ cụ thể. Franc Liu thiết kế khung chuyên môn và phối hợp với giảng viên hoặc người điều phối tại Việt Nam để triển khai bằng tiếng Việt.",
+    title: "Đào tạo AI có trách nhiệm và chương trình nội bộ theo nhu cầu tổ chức.",
+    meta: "Đào tạo AI & chương trình nội bộ cho đội ngũ chuyên môn | Franc Liu",
+    eyebrow: "ĐÀO TẠO AI · CHƯƠNG TRÌNH NỘI BỘ",
+    intro: "Chương trình tập trung vào quy trình AI có kiểm soát và có thể lặp lại, không phụ thuộc vào một thương hiệu công cụ cụ thể. Khóa học chung xây dựng năng lực nền tảng; chương trình nội bộ kết nối nguyên tắc với vai trò, quy chế, dữ liệu được phê duyệt và quy trình ưu tiên của từng tổ chức. Franc Liu thiết kế khung chuyên môn và phối hợp với giảng viên hoặc người điều phối tại Việt Nam để triển khai bằng tiếng Việt.",
     sections: [
       { heading: "Đối tượng", bullets: ["Luật sư và nhà quản lý công ty luật", "Bộ phận pháp chế doanh nghiệp", "Chuyên gia thuế, kế toán và kiểm toán", "CFO, giám đốc tài chính và đội ngũ tài chính", "Các tổ chức dịch vụ chuyên nghiệp khác"] },
       { heading: "Nội dung cốt lõi", bullets: ["Lựa chọn tình huống sử dụng phù hợp và bị cấm", "Chia công việc chuyên môn thành quy trình có thể rà soát", "Thiết kế chỉ dẫn và chuẩn bị nguồn", "Kiểm chứng nguồn, thời điểm, hệ thống pháp luật và phiên bản", "Bảo mật, dữ liệu cá nhân và phân quyền", "Rà soát thông tin sai, thiên lệch và tình huống lỗi", "Phê duyệt của con người, trách nhiệm và quy chế AI nội bộ"] },
+      { heading: "Hình thức triển khai", bullets: ["Briefing cho lãnh đạo hoặc thành viên hợp danh", "Workshop theo vai trò cho đội ngũ", "Chương trình năng lực nhiều buổi", "Phòng khám quy trình sử dụng dữ liệu mô phỏng hoặc được phê duyệt", "Đào tạo giảng viên nội bộ và người dẫn dắt AI", "Workshop về quy chế, cẩm nang và kế hoạch áp dụng nội bộ"] },
       { heading: "Mô hình triển khai", body: "Franc chịu trách nhiệm về khung chuyên môn, tình huống liên ngành và rà soát nội dung cốt lõi. Giảng viên hoặc người điều phối tại Việt Nam hỗ trợ trình bày bằng tiếng Việt, điều chỉnh ngôn ngữ, tương tác với học viên và rà soát nội dung địa phương phù hợp." },
       { heading: "Quy tắc dữ liệu", body: "Bài tập sử dụng dữ liệu mô phỏng, công khai hoặc đã được ẩn danh. Học viên không đưa thông tin khách hàng, dữ liệu cá nhân hoặc tài liệu mật vào hệ thống AI chưa được tổ chức phê duyệt." },
       { heading: "Giới hạn nghề nghiệp", body: "Chương trình nhằm phát triển năng lực và quy trình làm việc; không phải ý kiến pháp lý, thuế, kế toán hoặc đầu tư cho một vụ việc cụ thể và không cấp chứng chỉ nghề nghiệp chưa được công nhận." },
     ],
-    cta: "Trao đổi về chương trình đào tạo AI cho tổ chức",
+    relatedLinks: [
+      { label: "Theo dõi ghi chép AI FDE", href: "/vi/ai-forward-deployment" },
+      { label: "Xem ứng dụng Legal FDE", href: "/vi/legal-fde" },
+    ],
+    cta: "Trao đổi về khóa đào tạo AI hoặc chương trình nội bộ theo nhu cầu",
   },
   "quan-tri-du-lieu-ai": {
     title: "AI có trách nhiệm cần mô hình vận hành cho dữ liệu, quyết định và trách nhiệm giải trình.",
