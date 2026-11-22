@@ -1,3 +1,13 @@
+# vietnamlawyer.ai — Franc Liu
+
+## 当前定位与维护入口
+
+英文面向欧美客户，主题为 **AI enhanced legal counselor for your business in Vietnam**。越南语面向需要AI增强法律顾问解决方案的客户，强调客户可以自主控制数据；律所链接作为辅助分流。
+
+2026-11-22用户确认的完整要求见 [POSITIONING.md](POSITIONING.md)。开始任何维护前阅读 [AGENTS.md](AGENTS.md)，实施和发布状态见 [SEO.md](SEO.md)。以下保留原有技术说明；原模板描述不构成业务定位或功能已经启用的证明。
+
+---
+
 # vinext-starter
 
 A clean full-stack starter running on
