@@ -1,5 +1,5 @@
 import { pageMetadata } from '../seo';
-export const metadata = pageMetadata('/vi', 'Cố vấn pháp lý ứng dụng AI tại Việt Nam | Franc Liu', 'Kết nối doanh nghiệp Việt Nam với luật sư Trung Quốc tại HNQD; hướng dẫn thị thực lao động Trung Quốc, Legal FDE và giải pháp AI cùng Franc Liu.');
+export const metadata = pageMetadata('/vi', 'Giải pháp AI pháp lý và quyền kiểm soát dữ liệu | Franc Liu', 'Giải pháp cố vấn pháp lý ứng dụng AI cùng Franc Liu: nghiên cứu, rà soát tài liệu và tri thức, với quyền chủ động kiểm soát dữ liệu của khách hàng.');
 import { HomePage } from "../site-pages";
 
 export default function Page() { return <HomePage language="vi" />; }

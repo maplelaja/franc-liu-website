@@ -445,3 +445,12 @@ for (const [pages, slug, href, label] of [
   [viPages, 'kinh-nghiem-chung-chi', '/vi/cuu-sinh-vien-usc-viet-nam', 'Kết nối cựu sinh viên USC'],
 ] as const) { pages[slug].relatedLinks = [...(pages[slug].relatedLinks || []), {href,label}]; }
 viPages['goc-nhin'].relatedLinks = [...(viPages['goc-nhin'].relatedLinks || []), {label:'Thị thực và giấy phép lao động Trung Quốc — HNQD Việt Nam',href:'https://vietnamlawyers.ai/vi/thi-thuc-lao-dong-trung-quoc'}];
+
+// Audience requirements confirmed by the owner on 2026-11-22.
+const dataControl = { heading: 'Khách hàng chủ động kiểm soát dữ liệu', body: 'Khách hàng xác định phạm vi dữ liệu, người được truy cập, nơi xử lý và yêu cầu lưu giữ, xuất hoặc xóa. Trước khi triển khai, các bên thống nhất nhà cung cấp, việc sử dụng dữ liệu cho mô hình và quy trình phê duyệt. Lưu trữ riêng, môi trường do khách hàng quản lý và xử lý tại chỗ là các phương án cần đánh giá theo dự án, không phải cam kết rằng mọi chức năng đã sẵn có.' };
+for(const slug of ['legal-fde','giai-phap-ai-doanh-nghiep','quan-tri-du-lieu-ai','dao-tao-ai','lien-he']) { viPages[slug].sections.unshift({...dataControl}); }
+viPages['legal-fde'].title='Giải pháp cố vấn pháp lý ứng dụng AI cho đội ngũ của bạn.';
+viPages['legal-fde'].intro='Thiết kế quy trình AI cho nghiên cứu pháp lý, rà soát tài liệu và quản lý tri thức. Khách hàng chủ động kiểm soát dữ liệu; chuyên gia giữ quyền phê duyệt. Bắt đầu bằng đánh giá một quy trình và yêu cầu dữ liệu, sau đó thống nhất phạm vi thí điểm.';
+viPages['legal-fde'].cta='Trao đổi quy trình pháp lý và yêu cầu kiểm soát dữ liệu';
+viPages['lien-he'].intro='Trao đổi về nhu cầu AI pháp lý, quy trình muốn cải thiện và yêu cầu kiểm soát dữ liệu. Trước tiên chỉ chia sẻ mô tả khái quát; không gửi hồ sơ mật trước khi thống nhất cách tiếp nhận.';
+viPages['lien-he'].sections.unshift({heading:'Chuẩn bị cho cuộc trao đổi',bullets:['Quy trình pháp lý cần hỗ trợ và người sử dụng','Loại dữ liệu và yêu cầu bảo mật','Yêu cầu về quyền truy cập, lưu trữ và nhà cung cấp','Tiêu chí đánh giá kết quả và người phê duyệt']});

@@ -38,7 +38,7 @@ function Footer({ language }: { language: Language }) {
     <footer>
       <div className="footer-grid">
         <div><div className="brand brand--footer"><span className="brand-mark">FL</span><span><b>Franc Liu</b><small>Hanoi · Vietnam</small></span></div></div>
-        <p>{vi ? "Franc Liu cung cấp định hướng pháp lý ứng dụng AI cho doanh nghiệp tại Việt Nam, kết hợp chuyên môn pháp lý xuyên biên giới với kinh nghiệm tài chính và vận hành." : "Franc Liu provides AI-enhanced legal counsel for businesses in Vietnam, combining cross-border legal judgment with finance and operating experience."}</p>
+        <p>{vi ? "Giải pháp cố vấn pháp lý ứng dụng AI cho doanh nghiệp và đội ngũ pháp lý, với quyền chủ động kiểm soát dữ liệu của khách hàng và rà soát chuyên môn." : "Franc Liu provides AI-enhanced legal counsel for businesses in Vietnam, combining cross-border legal judgment with finance and operating experience."}</p>
         <div className="footer-links">
           <a href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Liên hệ" : "Contact"}</a>
           <a href="https://www.linkedin.com/in/francliu/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -80,10 +80,10 @@ export function HomePage({ language }: { language: Language }) {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">FRANC LIU · LEGAL COUNSEL · VIETNAM</p>
-          <h1>{vi ? "Cố vấn pháp lý ứng dụng AI cho hoạt động kinh doanh tại Việt Nam." : "AI enhanced Legal counselor for your business in Vietnam"}</h1>
-          <p className="lede">{vi ? "Franc Liu là luật sư, luật sư thành viên cao cấp và cựu sinh viên USC, hỗ trợ doanh nghiệp giải quyết vấn đề pháp lý tại Việt Nam. Kinh nghiệm tài chính, vận hành và pháp lý xuyên biên giới được kết hợp với AI để hỗ trợ nghiên cứu, rà soát tài liệu và quy trình pháp lý dưới sự giám sát chuyên môn." : "Franc Liu is a lawyer, senior partner and USC graduate helping international businesses address legal decisions in Vietnam. He combines cross-border legal judgment with finance and operating experience, using AI to support research, document review and legal workflows under professional supervision."}</p>
+          <h1>{vi ? "Giải pháp cố vấn pháp lý ứng dụng AI. Dữ liệu do bạn chủ động kiểm soát." : "AI enhanced Legal counselor for your business in Vietnam"}</h1>
+          <p className="lede">{vi ? "Franc Liu hỗ trợ doanh nghiệp và đội ngũ pháp lý thiết kế giải pháp AI cho nghiên cứu, rà soát tài liệu và quản lý tri thức. Khách hàng chủ động xác định dữ liệu được sử dụng, người được truy cập và yêu cầu lưu giữ. Cách triển khai cụ thể được thống nhất trong phạm vi dự án; luật sư giữ vai trò đánh giá và phê duyệt chuyên môn." : "Franc Liu is a lawyer, senior partner and USC graduate helping European and North American businesses address legal decisions in Vietnam. He combines cross-border legal judgment with finance and operating experience, using AI to support research, document review and legal workflows under professional supervision."}</p>
           <div className="hero-actions">
-            <a className="button button--primary" href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Trao đổi nhu cầu pháp lý tại Việt Nam" : primary}<Arrow /></a>
+            <a className="button button--primary" href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Trao đổi về giải pháp AI pháp lý" : primary}<Arrow /></a>
             <a className="button button--ghost" href={vi ? "/vi/legal-fde" : "/legal-fde"}>{vi ? "Khám phá quy trình pháp lý ứng dụng AI" : secondary}<Arrow /></a>
           </div>
           <a className="hero-linkedin" href="https://www.linkedin.com/in/francliu/" target="_blank" rel="noreferrer">{vi ? "Kết nối với Franc trên LinkedIn" : "Connect with Franc on LinkedIn"} <Arrow /></a>
@@ -96,7 +96,7 @@ export function HomePage({ language }: { language: Language }) {
         </div>
       </section>
 
-      {vi && <section className="section vietnamese-channel"><p className="section-label">DÀNH CHO KHÁCH HÀNG VIỆT NAM</p><h2>Tìm luật sư Trung Quốc hoặc giải pháp AI cho đội ngũ của bạn.</h2><p>Franc Liu phụ trách hướng giải pháp AI và vận hành pháp lý trên website này. Dịch vụ luật sư, tiếp nhận vụ việc và tài liệu pháp lý tiếng Việt nằm tại website Công ty Luật Hòa Nghĩa Quan Đạt (Việt Nam).</p><div className="channel-cards"><a href="https://vietnamlawyers.ai/vi"><h3>Doanh nghiệp Việt Nam cần luật sư Trung Quốc</h3><p>Hợp đồng, công nợ, thẩm tra đối tác và tranh chấp — đến website công ty luật.</p></a><a href="https://vietnamlawyers.ai/vi/thi-thuc-lao-dong-trung-quoc"><h3>Thị thực và giấy phép lao động Trung Quốc</h3><p>Chuyên đề 8 phần dành cho công dân Việt Nam và đơn vị tuyển dụng.</p></a><a href="/vi/legal-fde"><h3>AI cho công việc pháp lý</h3><p>Khám phá Legal FDE, quy trình có kiểm soát và đào tạo cho đội ngũ nội bộ.</p></a></div></section>}
+      {vi && <section className="section vietnamese-channel"><p className="section-label">GIẢI PHÁP CHO ĐỘI NGŨ PHÁP LÝ</p><h2>AI hỗ trợ công việc. Bạn quyết định cách sử dụng dữ liệu.</h2><p>Bắt đầu từ một quy trình, xác định quyền truy cập và tiêu chí đánh giá trước khi lựa chọn công nghệ.</p><div className="channel-cards"><a href="/vi/legal-fde"><h3>Giải pháp cố vấn pháp lý AI</h3><p>Nghiên cứu, rà soát tài liệu và tri thức với phê duyệt của chuyên gia.</p></a><a href="/vi/quan-tri-du-lieu-ai"><h3>Quyền kiểm soát dữ liệu</h3><p>Thống nhất phạm vi dữ liệu, nơi xử lý, quyền truy cập, lưu giữ, xuất và xóa dữ liệu.</p></a><a href="/vi/dao-tao-ai"><h3>Đưa giải pháp vào đội ngũ</h3><p>Thí điểm có đánh giá, đào tạo và quy trình sử dụng dữ liệu được phê duyệt.</p></a></div><p>Phương án lưu trữ riêng hoặc triển khai trong môi trường của khách hàng cần được đánh giá và xác nhận theo từng dự án; không mặc định mọi chức năng đã sẵn sàng.</p></section>}
       <section className="proof" aria-label="Professional background">
         {(vi ? ["Huawei & Motorola", "Lãnh đạo CFO/COO", "Big Four & PE/VC", "Peking University & USC", "U.S. CPA (AICPA)"] : ["Huawei & Motorola", "Core CFO/COO Leadership", "Big Four & PE/VC", "Peking University & USC", "U.S. CPA (AICPA)"]).map(item => <span key={item}>{item}</span>)}
       </section>
@@ -116,6 +116,7 @@ export function HomePage({ language }: { language: Language }) {
         <div><p>{vi ? "AI hỗ trợ sắp xếp thông tin vụ việc, tìm nguồn, so sánh tài liệu và chuẩn bị nội dung để rà soát. Luật sư chịu trách nhiệm về nhận định pháp lý, bảo mật, xác minh và tư vấn. Legal FDE nghiên cứu các quy trình qua thử nghiệm có kiểm soát; phần mềm được giới thiệu vẫn đang thử nghiệm nội bộ." : "AI can help organize matter information, retrieve sources, compare document versions and prepare reviewable work. Lawyers remain responsible for legal judgment, confidentiality, verification and advice. Legal FDE explores these workflows through controlled testing; the software described here remains in internal testing."}</p><div className="inline-links"><a className="text-link" href={vi ? "/vi/ai-forward-deployment" : "/ai-forward-deployment"}>{vi ? "Đọc chuyên mục AI FDE" : "Read the AI FDE column"} <Arrow /></a><a className="text-link" href={vi ? "/vi/dao-tao-ai" : "/ai-training"}>{vi ? "Xem đào tạo AI / nội bộ" : "Explore AI training / in-house programs"} <Arrow /></a></div></div>
       </section>
 
+      {vi && <section className="section"><h2>Nguồn pháp lý liên quan</h2><p>Nếu nhu cầu của bạn là tìm luật sư Trung Quốc, hãy đến <a href="https://vietnamlawyers.ai/vi">kênh tiếng Việt của công ty luật</a>. Tham khảo thêm <a href="https://vietnamlawyers.ai/vi/thi-thuc-lao-dong-trung-quoc">hướng dẫn thị thực và giấy phép lao động Trung Quốc</a>.</p></section>}
       <section className="firm-band">
         <div><p className="section-label">{vi ? "NĂNG LỰC PHỐI HỢP" : "COORDINATED CAPABILITY"}</p><h2>{firmName}</h2></div>
         <div><p>{vi ? "Franc là Luật sư thành viên cao cấp và Đồng Luật sư điều hành, chủ yếu làm việc tại Hà Nội. Các luật sư quốc tế và luật sư Việt Nam phối hợp trong đầu tư, giao dịch, quản trị, dữ liệu và hoạt động thường xuyên." : "Franc is Senior Partner and Co-Managing Partner, based primarily in Hanoi. International lawyers and Vietnamese lawyers collaborate on investment, transactions, governance, data and continuing operations."}</p><a className="text-link text-link--light" href={vi ? "https://vietnamlawyers.ai/vi" : "https://vietnamlawyers.ai"}>{vi ? "Đến website công ty luật" : "Visit the Vietnam law firm"} <Arrow /></a></div>
@@ -124,7 +125,7 @@ export function HomePage({ language }: { language: Language }) {
       <section className="closing">
         <p className="section-label">{vi ? "BẮT ĐẦU TỪ QUYẾT ĐỊNH" : "START WITH THE DECISION"}</p>
         <h2>{vi ? "Một vấn đề phức tạp cần trở thành kế hoạch quyết định và thực thi rõ ràng." : "A complex business problem should become a clear decision and execution plan."}</h2>
-        <a className="button button--dark" href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Trao đổi về vấn đề pháp lý" : "Discuss a legal matter"}<Arrow /></a>
+        <a className="button button--dark" href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Trao đổi nhu cầu AI và dữ liệu" : "Discuss a legal matter"}<Arrow /></a>
       </section>
     </Shell>
   );
