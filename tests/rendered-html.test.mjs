@@ -34,9 +34,9 @@ test("renders all English and Vietnamese routes", async () => {
 
 test("homepage carries approved positioning and CTAs", async () => {
   const app = await worker(); const response = await fetchRoute(app, "/"); const html = await response.text();
-  assert.match(html, /Better Vietnam expansion decisions/);
-  assert.match(html, /Explore AI Solutions to Aid Enterprises/);
-  assert.match(html, /Promote Your Growth in Vietnam and South-East Asia/);
+  assert.match(html, /AI enhanced Legal counselor for your business in Vietnam/);
+  assert.match(html, /Discuss your legal needs in Vietnam/);
+  assert.match(html, /Explore AI-enhanced legal workflows/);
   assert.match(html, /Core CFO\/COO Leadership/);
   assert.match(html, /U\.S\. CPA \(AICPA\)/);
   assert.doesNotMatch(html, /15 years|two foreign lawyers|two Vietnamese lawyers/i);
@@ -55,14 +55,14 @@ test("AI and credentials pages contain production proof", async () => {
 test("AI FDE and training columns are published in English and Vietnamese", async () => {
   const app = await worker();
   const fde = await (await fetchRoute(app, "/ai-forward-deployment")).text();
-  assert.match(fde, /AI FDE: from demonstration to operating capability/);
+  assert.match(fde, /AI FDE for legal and professional workflows/);
   assert.match(fde, /internal law-firm testing/);
   assert.match(fde, /Legal FDE field notes/);
   const training = await (await fetchRoute(app, "/ai-training")).text();
-  assert.match(training, /tailored in-house programs/);
+  assert.match(training, /AI training for legal teams/);
   assert.match(training, /Train-the-trainer/);
   const viFde = await (await fetchRoute(app, "/vi/ai-forward-deployment")).text();
-  assert.match(viFde, /AI FDE: từ trình diễn đến năng lực vận hành/);
+  assert.match(viFde, /AI FDE cho quy trình pháp lý/);
   const viTraining = await (await fetchRoute(app, "/vi/dao-tao-ai")).text();
   assert.match(viTraining, /chương trình nội bộ/);
 });
@@ -70,7 +70,7 @@ test("AI FDE and training columns are published in English and Vietnamese", asyn
 test("page titles contain one Franc Liu suffix", async () => {
   const app = await worker();
   const html = await (await fetchRoute(app, "/ai-training")).text();
-  assert.match(html, /<title>AI Training &amp; In-house Programs for Professional Teams \| Franc Liu<\/title>/);
+  assert.match(html, /<title>Legal AI Training &amp; In-house Programs \| Franc Liu<\/title>/);
   assert.doesNotMatch(html, /Franc Liu \| Franc Liu/);
 });
 

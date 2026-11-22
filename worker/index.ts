@@ -40,7 +40,9 @@ const worker = {
       }, allowedWidths);
     }
 
-    return handler.fetch(request, env, ctx);
+    const localeHeaders = new Headers(request.headers);
+    localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "en");
+    return handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
   },
 };
 

@@ -1,3 +1,4 @@
+import { pageMetadata } from '../seo';
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { enPages } from "../content";
@@ -7,7 +8,7 @@ export function generateStaticParams() { return Object.keys(enPages).map(slug =>
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const page = enPages[slug];
-  return page ? { title: { absolute: page.meta }, description: page.intro } : {};
+  return page ? pageMetadata('/'+slug, page.meta, page.intro) : {};
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

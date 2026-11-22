@@ -42,3 +42,4 @@ yarn-error.log*
 /dev-server*.log
 /.pack-tmp/
 /site-build.tar.gz
+*.tsbuildinfo
