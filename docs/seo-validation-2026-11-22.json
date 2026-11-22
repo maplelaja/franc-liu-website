@@ -1,0 +1,45 @@
+{
+  "source": "b7f0b8d00da15edee98bb28ea6c75b860cad55fe",
+  "siteVersion": 5,
+  "deploymentId": "appgdep_6b028f40b9e8819180c5f9fb13cc2937",
+  "tests": 9,
+  "checkedAt": "2026-11-22T06:44:50.790Z",
+  "origin": "https://vietnamlawyer.ai",
+  "pages": 30,
+  "articleCount": 0,
+  "crawlPassed": true,
+  "browserPassed": true,
+  "browserPages": 6,
+  "viewportChecks": 24,
+  "viewports": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "interactions": [
+    {
+      "site": "singular",
+      "escape": true,
+      "closed": true
+    },
+    {
+      "site": "singular",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 16,
+      "tables": 0
+    },
+    {
+      "site": "singular",
+      "nojsRoute": "/usc-alumni-vietnam",
+      "h1": 1,
+      "links": 4,
+      "tables": 0
+    }
+  ],
+  "limitations": [
+    "Automated accessibility checks are not a complete accessibility certification.",
+    "No GSC/GA4 performance measurement or ranking claim."
+  ]
+}
