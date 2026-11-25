@@ -7,6 +7,7 @@ import { alternatePaths, enPages, firmName, nav, type Language, type PageContent
 
 const primary = "Discuss your legal needs in Vietnam";
 const secondary = "Explore AI-enhanced legal workflows";
+const contactEmail = 'mailto:Franc.f.LIU@Gmail.com';
 
 function Header({ language }: { language: Language }) {
   const pathname = usePathname();
@@ -20,7 +21,7 @@ function Header({ language }: { language: Language }) {
         <span className="brand-mark">FL</span>
         <span><b>Franc Liu</b><small>AI enhanced Legal counselor for your business in Vietnam</small></span>
       </a>
-      <nav aria-label="Primary navigation">
+      <nav aria-label={language === 'vi' ? 'Điều hướng chính' : 'Primary navigation'}>
         {nav[language].map(([label, href]) => <a key={href} href={href} aria-current={pathname===href ? "page" : undefined}>{label}</a>)}
       </nav>
       <div className="header-actions">
@@ -41,6 +42,7 @@ function Footer({ language }: { language: Language }) {
         <p>{vi ? "Giải pháp cố vấn pháp lý ứng dụng AI cho doanh nghiệp và đội ngũ pháp lý, với quyền chủ động kiểm soát dữ liệu của khách hàng và rà soát chuyên môn." : "Franc Liu provides AI-enhanced legal counsel for businesses in Vietnam, combining cross-border legal judgment with finance and operating experience."}</p>
         <div className="footer-links">
           <a href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Liên hệ" : "Contact"}</a>
+          <a href={contactEmail}>{vi ? "Gửi email cho Franc Liu" : "Email Franc Liu"}</a>
           <a href="https://www.linkedin.com/in/francliu/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href={vi ? "https://vietnamlawyers.ai/vi" : "https://vietnamlawyers.ai"}>{vi ? "Công ty luật HNQD — Tiếng Việt" : "HNQD Vietnam Law Firm"}</a>
           <a href={vi ? "/vi/cuu-sinh-vien-usc-viet-nam" : "/usc-alumni-vietnam"}>USC Alumni · Vietnam</a>
@@ -132,19 +134,25 @@ export function HomePage({ language }: { language: Language }) {
 }
 
 export function DetailPage({ language, content }: { language: Language; content: PageContent }) {
+  const pathname = usePathname();
+  const vi = language === 'vi';
   const isBook = content.eyebrow.includes("BOOK") || content.eyebrow.includes("SÁCH");
   const isContact = content.eyebrow === "CONTACT" || content.eyebrow === "LIÊN HỆ";
-  const href = isBook ? "https://www.amazon.com/dp/3659394726" : isContact ? "https://www.linkedin.com/in/francliu/" : language === "vi" ? "/vi/lien-he" : "/contact";
+  const href = isBook ? "https://www.amazon.com/dp/3659394726" : isContact ? contactEmail : vi ? "/vi/lien-he" : "/contact";
+  const actionLabel = isBook ? (vi ? 'Xem sách trên Amazon' : 'View the book on Amazon') : isContact ? (vi ? 'Gửi email cho Franc Liu' : 'Email Franc Liu') : vi ? 'Trao đổi giải pháp AI và dữ liệu' : 'Discuss your legal needs in Vietnam';
+  const crumbs = [{name:vi ? 'Trang chủ' : 'Home',url:'https://vietnamlawyer.ai'+(vi?'/vi':'/')},{name:content.title,url:'https://vietnamlawyer.ai'+pathname}];
   return (
     <Shell language={language}>
       <article className="page">
-        <header className="page-hero"><p className="eyebrow">{content.eyebrow}</p><h1>{content.title}</h1><p className="lede">{content.intro}</p></header>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map((crumb,index)=>({'@type':'ListItem',position:index+1,name:crumb.name,item:crumb.url}))}).replace(/</g,'\\u003c')}} />
+        <header className="page-hero"><nav className="page-breadcrumb" aria-label={vi ? 'Đường dẫn' : 'Breadcrumbs'}><ol><li><a href={vi?'/vi':'/'}>{vi?'Trang chủ':'Home'}</a></li><li><a href={pathname} aria-current="page">{content.eyebrow}</a></li></ol></nav><p className="eyebrow">{content.eyebrow}</p><h1>{content.title}</h1><p className="lede">{content.intro}</p>{isContact && <><div className="hero-actions contact-actions"><a className="button button--primary" href={contactEmail}>{vi?'Gửi email cho Franc Liu':'Email Franc Liu'}</a><a className="button button--ghost" href="https://www.linkedin.com/in/francliu/">{vi?'Kết nối trên LinkedIn':'Connect on LinkedIn'}</a></div><p>{vi?'Chỉ gửi mô tả khái quát. Chưa gửi hồ sơ mật hoặc dữ liệu cá nhân nhạy cảm.':'Send a brief overview only. Please do not attach confidential files or sensitive personal data.'}</p></>}</header>
+        {content.sections.length > 2 && <details className="page-toc"><summary>{vi ? 'Nội dung trang này' : 'On this page'}</summary><nav aria-label={vi ? 'Mục lục trang' : 'On this page'}><ol>{content.sections.map((section,index)=><li key={section.heading}><a href={`#section-${index+1}`}>{section.heading}</a></li>)}</ol></nav></details>}
         {content.media && <figure className="page-media"><img src={content.media.src} alt={content.media.alt} /><figcaption>{content.media.caption}</figcaption></figure>}
         <div className="article-grid">
-          {content.sections.map((section, index) => <section className="article-section" key={section.heading}><span className="index">{String(index + 1).padStart(2, "0")}</span><div><h2>{section.heading}</h2>{section.body && <p>{section.body}</p>}{section.bullets && <ul>{section.bullets.map(item => <li key={item}>{item}</li>)}</ul>}</div></section>)}
+          {content.sections.map((section, index) => <section className="article-section" key={section.heading}><span className="index">{String(index + 1).padStart(2, "0")}</span><div><h2 id={`section-${index+1}`} tabIndex={-1}>{section.heading}</h2>{section.body && <p>{section.body}</p>}{section.bullets && <ul>{section.bullets.map(item => <li key={item}>{item}</li>)}</ul>}</div></section>)}
         </div>
         {content.relatedLinks && <div className="page-related inline-links">{content.relatedLinks.map(link => <a className="text-link" href={link.href} key={link.href}>{link.label} <Arrow /></a>)}</div>}
-        {content.cta && <div className="page-cta"><h2>{content.cta}</h2><a className="button button--primary" href={href}>{language === "vi" ? "Tiếp tục" : "Continue"}<Arrow /></a></div>}
+        <div className="page-cta"><h2>{content.cta || (vi ? 'Trao đổi nhu cầu AI pháp lý và kiểm soát dữ liệu' : 'Discuss the legal needs of your Vietnam business')}</h2><a className="button button--primary" href={href}>{actionLabel}</a></div>
       </article>
     </Shell>
   );

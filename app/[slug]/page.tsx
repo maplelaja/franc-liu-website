@@ -8,7 +8,7 @@ export function generateStaticParams() { return Object.keys(enPages).map(slug =>
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const page = enPages[slug];
-  return page ? pageMetadata('/'+slug, page.meta, page.intro) : {};
+  return page ? pageMetadata('/'+slug, page.meta, page.description || page.intro) : {};
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

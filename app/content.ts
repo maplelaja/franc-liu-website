@@ -3,6 +3,7 @@ export type Language = "en" | "vi";
 export type PageContent = {
   title: string;
   meta: string;
+  description?: string;
   eyebrow: string;
   intro: string;
   media?: { src: string; alt: string; caption: string };
@@ -24,12 +25,12 @@ export const nav = {
     ["Insights", "/insights"],
   ],
   vi: [
+    ["AI pháp lý", "/vi/legal-fde"],
+    ["Quản trị dữ liệu & AI", "/vi/quan-tri-du-lieu-ai"],
+    ["Đào tạo AI / Nội bộ", "/vi/dao-tao-ai"],
     ["Giới thiệu", "/vi/gioi-thieu-franc-liu"],
     ["Phát triển tại Việt Nam", "/vi/phat-trien-tai-viet-nam"],
     ["Tài chính & M&A", "/vi/tai-chinh-ma-dau-tu"],
-    ["AI pháp lý", "/vi/legal-fde"],
-    ["Đào tạo AI / Nội bộ", "/vi/dao-tao-ai"],
-    ["Quản trị dữ liệu & AI", "/vi/quan-tri-du-lieu-ai"],
     ["Góc nhìn", "/vi/goc-nhin"],
   ],
 } as const;
@@ -454,3 +455,26 @@ viPages['legal-fde'].intro='Thiết kế quy trình AI cho nghiên cứu pháp l
 viPages['legal-fde'].cta='Trao đổi quy trình pháp lý và yêu cầu kiểm soát dữ liệu';
 viPages['lien-he'].intro='Trao đổi về nhu cầu AI pháp lý, quy trình muốn cải thiện và yêu cầu kiểm soát dữ liệu. Trước tiên chỉ chia sẻ mô tả khái quát; không gửi hồ sơ mật trước khi thống nhất cách tiếp nhận.';
 viPages['lien-he'].sections.unshift({heading:'Chuẩn bị cho cuộc trao đổi',bullets:['Quy trình pháp lý cần hỗ trợ và người sử dụng','Loại dữ liệu và yêu cầu bảo mật','Yêu cầu về quyền truy cập, lưu trữ và nhà cung cấp','Tiêu chí đánh giá kết quả và người phê duyệt']});
+
+// Search summaries describe each audience's actual service, without implying a shipped AI product.
+const searchDescriptions: Record<string, string> = {
+  'vietnam-expansion': 'Legal counsel for European and North American businesses entering Vietnam: investment structure, contracts, employment and local professional coordination.',
+  'legal-fde': 'Explore AI-enhanced legal research, document review and knowledge workflows for your Vietnam business, with lawyer oversight and an agreed data-handling scope.',
+  'ai-enabled-business-solutions': 'Assess an AI-supported legal workflow for your Vietnam business, from document review to knowledge retrieval, with defined data access and human approval.',
+  'data-ai-governance': 'Plan data access, vendor responsibilities, human review and exit arrangements for AI-supported legal work in Vietnam with Franc Liu.',
+  'contact': 'Contact Franc Liu about legal needs in Vietnam or AI-enhanced legal workflows. Start with a brief overview; agree how confidential materials will be handled.',
+};
+for (const [slug, description] of Object.entries(searchDescriptions)) enPages[slug].description = description;
+const viSearchDescriptions: Record<string, string> = {
+  'legal-fde': 'Giải pháp cố vấn pháp lý ứng dụng AI: nghiên cứu, rà soát và quản lý tri thức. Khách hàng chủ động xác định quyền truy cập và cách xử lý dữ liệu.',
+  'giai-phap-ai-doanh-nghiep': 'Đánh giá quy trình pháp lý ứng dụng AI với phạm vi dữ liệu, tiêu chí kiểm thử và phê duyệt của chuyên gia được thống nhất theo dự án.',
+  'quan-tri-du-lieu-ai': 'Xác định quyền truy cập, nơi xử lý, lưu giữ, xuất và xóa dữ liệu trong giải pháp AI pháp lý. Phương án cụ thể được đánh giá theo từng dự án.',
+  'dao-tao-ai': 'Đào tạo AI cho đội ngũ pháp lý: chọn quy trình, đặt quy tắc dữ liệu, kiểm tra kết quả và xác định trách nhiệm phê duyệt của con người.',
+  'lien-he': 'Liên hệ Franc Liu về giải pháp cố vấn pháp lý ứng dụng AI và quyền kiểm soát dữ liệu. Gửi mô tả khái quát trước khi thống nhất cách tiếp nhận hồ sơ.',
+};
+for (const [slug, description] of Object.entries(viSearchDescriptions)) viPages[slug].description = description;
+viPages['lien-he'].title = 'Trao đổi về giải pháp AI pháp lý và quyền kiểm soát dữ liệu.';
+viPages['lien-he'].meta = 'Liên hệ về giải pháp AI pháp lý và dữ liệu | Franc Liu';
+viPages['legal-fde'].meta = 'Giải pháp cố vấn pháp lý AI, chủ động dữ liệu | Franc Liu';
+enPages.contact.cta = 'Discuss your business legal needs in Vietnam';
+viPages['lien-he'].cta = 'Trao đổi nhu cầu AI pháp lý và dữ liệu';
