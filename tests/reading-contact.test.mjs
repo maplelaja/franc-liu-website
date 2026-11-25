@@ -17,7 +17,7 @@ test('both contact pages offer a direct email without requiring a social account
 test('all detail pages have matching breadcrumb schema and working section links',async()=>{
   const xml=await render('/sitemap.xml');
   const paths=[...xml.matchAll(/<loc>https:\/\/vietnamlawyer.ai([^<]*)<\/loc>/g)].map(m=>m[1]).filter(p=>p!=='/'&&p!=='/vi');
-  assert.equal(paths.length,28);
+  assert.equal(paths.length,32);
   for(const path of paths){
     const html=await render(path);
     const schemas=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1]));

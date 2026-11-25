@@ -1,0 +1,142 @@
+{
+  "site": "personal",
+  "domain": "https://vietnamlawyer.ai",
+  "source": "4b29148a86ce68ef20cf8146aae571711b976aa6",
+  "deployment": "appgdep_6b069e45b3988191b8fdd5fef5047988",
+  "version": "appgprj_6a78beb162d8819199a491108252fe92~appgver_567f2db6e6748191827a19abd01fe3c5",
+  "tests": 11,
+  "crawl": {
+    "site": "singular",
+    "base": "https://vietnamlawyer.ai",
+    "checkedAt": "2026-11-25T08:37:58.160Z",
+    "pages": 30,
+    "articleCount": 0,
+    "errors": [],
+    "passed": true
+  },
+  "browser": {
+    "phase": "live",
+    "checkedAt": "2026-11-25T08:38:16.154Z",
+    "passed": true,
+    "pages": 8,
+    "layouts": 32,
+    "noScript": true,
+    "records": [
+      {
+        "site": "personal",
+        "route": "/",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/vi",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/contact",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/vi/lien-he",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/vi/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/vi/quan-tri-du-lieu-ai",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "personal",
+        "route": "/vietnam-expansion",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      }
+    ]
+  },
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "buildPassed": true,
+  "typecheckPassed": true,
+  "previewPassed": true,
+  "limitations": [
+    "Automated accessibility checks are not full accessibility certification.",
+    "No verified GSC/GA4 report or real-user Core Web Vitals baseline.",
+    "Editorial update date is not a fresh legal-source verification date.",
+    "AdSense account approval remains unresolved."
+  ]
+}

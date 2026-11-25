@@ -1,3 +1,4 @@
+import { phaseOneNav, phaseOnePages } from './phase-one';
 export type Language = "en" | "vi";
 
 export type PageContent = {
@@ -14,26 +15,7 @@ export type PageContent = {
 
 export const firmName = "Công ty Luật TNHH Hòa Nghĩa Quan Đạt (Việt Nam)";
 
-export const nav = {
-  en: [
-    ["About", "/about-franc-liu"],
-    ["Vietnam Expansion", "/vietnam-expansion"],
-    ["Finance & M&A", "/finance-ma-investment"],
-    ["Legal AI", "/legal-fde"],
-    ["AI Training / In-house", "/ai-training"],
-    ["Data & AI Governance", "/data-ai-governance"],
-    ["Insights", "/insights"],
-  ],
-  vi: [
-    ["AI pháp lý", "/vi/legal-fde"],
-    ["Quản trị dữ liệu & AI", "/vi/quan-tri-du-lieu-ai"],
-    ["Đào tạo AI / Nội bộ", "/vi/dao-tao-ai"],
-    ["Giới thiệu", "/vi/gioi-thieu-franc-liu"],
-    ["Phát triển tại Việt Nam", "/vi/phat-trien-tai-viet-nam"],
-    ["Tài chính & M&A", "/vi/tai-chinh-ma-dau-tu"],
-    ["Góc nhìn", "/vi/goc-nhin"],
-  ],
-} as const;
+export const nav = phaseOneNav;
 
 export const alternatePaths: Record<string, string> = {
   "/": "/vi",
@@ -478,3 +460,22 @@ viPages['lien-he'].meta = 'Liên hệ về giải pháp AI pháp lý và dữ li
 viPages['legal-fde'].meta = 'Giải pháp cố vấn pháp lý AI, chủ động dữ liệu | Franc Liu';
 enPages.contact.cta = 'Discuss your business legal needs in Vietnam';
 viPages['lien-he'].cta = 'Trao đổi nhu cầu AI pháp lý và dữ liệu';
+
+// Phase one approved on 2026-11-26; replaces earlier audience and stage copy.
+Object.assign(enPages, phaseOnePages.en);
+Object.assign(viPages, phaseOnePages.vi);
+
+for (const pages of [enPages, viPages]) {
+  const fde = pages["ai-forward-deployment"];
+  fde.sections = fde.sections.map(section => {
+    if (section.heading === "Current development focus") return {heading:"Current internal operations",body:"Ops has been implemented in a law firm in Vietnam and is in internal law-firm use and validation. Lawyers communicate with clients and make the initial assessment before using the system, then collaborate with an LLM and review the final solution. After validation, the system will be demonstrated to other law firms."};
+    if (section.heading === "Current boundary") return {heading:section.heading,body:"Ops currently has no public registration or self-service trial. AI deployment services for law firms in Vietnam can be discussed and separately scoped. Direct website question intake is a future development. Specific features and data controls require confirmation."};
+    if (section.heading === "Trọng tâm phát triển hiện nay") return {heading:"Vận hành nội bộ hiện nay",body:"Ops đã được triển khai tại công ty luật ở Việt Nam, đang sử dụng và kiểm chứng nội bộ. Luật sư tiếp nhận, phân tích ban đầu rồi làm việc cùng LLM trong hệ thống và rà soát phương án cuối cùng. Sau kiểm chứng, hệ thống sẽ được giới thiệu cho công ty luật khác."};
+    if (section.heading === "Giới hạn hiện tại") return {heading:section.heading,body:"Ops chưa mở đăng ký hoặc dùng thử công khai. Có thể trao đổi dịch vụ triển khai AI cho công ty luật Việt Nam theo phạm vi riêng. Khách hàng trực tiếp đặt câu hỏi trên website và chuyển vào hệ thống là kế hoạch giai đoạn sau. Chức năng và quyền kiểm soát dữ liệu cần được xác nhận."};
+    return section;
+  });
+}
+
+// Owner-confirmed deployment options; do not infer model-provider data terms from on-premises Ops.
+viPages['quan-tri-du-lieu-ai'].sections.unshift({heading:'Lựa chọn triển khai và mô hình',body:'Chúng tôi cung cấp tùy chỉnh quy trình theo công ty luật và khách hàng, kết nối các mô hình LLM của nhà cung cấp lớn, và triển khai Ops tại chỗ trên hạ tầng công ty luật. Phương án nêu rõ cấu hình, nơi xử lý, quyền truy cập và luồng dữ liệu tới từng nhà cung cấp. Triển khai Ops tại chỗ không mặc nhiên có nghĩa mọi LLM đều chạy ngoại tuyến hoặc không có dữ liệu gửi qua API.'});
+enPages['data-ai-governance'].sections.unshift({heading:'Deployment and model choices',body:'Law-firm deployment services can include client-specific workflows, connections to leading LLM providers and on-premises Ops deployment. Agree the configuration and data flows for each provider. Hosting Ops on premises does not automatically mean every LLM runs offline or that no information is sent through a model-provider API.'});

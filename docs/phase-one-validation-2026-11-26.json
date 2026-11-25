@@ -1,0 +1,235 @@
+{
+  "localDate": "2026-11-26",
+  "timezone": "Asia/Saigon",
+  "status": "implemented-local-preview-awaiting-review",
+  "productionDeployed": false,
+  "sitesVersionSaved": false,
+  "gitCommittedOrPushed": false,
+  "domain": "vietnamlawyer.ai",
+  "preview": "http://127.0.0.1:3007",
+  "build": "passed",
+  "typescript": "passed",
+  "regression": {
+    "passed": 14,
+    "failed": 0
+  },
+  "browser": {
+    "base": "http://127.0.0.1:3007",
+    "checkedAt": "2026-11-25T17:48:19.807Z",
+    "routes": [
+      {
+        "route": "/",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/contact",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": true,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/lien-he",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": true,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/legal-services",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/how-it-works",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/scope-and-fees",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/trien-khai-ai-cong-ty-luat",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/quan-tri-du-lieu-ai",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/dao-tao-ai",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      }
+    ],
+    "screenshots": [
+      "en-home-1440.png",
+      "en-home-390.png",
+      "vi-home-1440.png",
+      "vi-home-390.png"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "crawl": {
+    "checkedAt": "2026-11-25T17:48:19.328Z",
+    "pages": 34,
+    "uniqueTitles": 34,
+    "uniqueDescriptions": 34,
+    "internalLinksAndAnchors": true,
+    "errors": [],
+    "passed": true,
+    "reviewDirectory": "C:\\Users\\FL\\Documents\\Codex\\1113-GEO-VN\\phase-one-2026-11-26\\review-site"
+  },
+  "offline": {
+    "htmlFiles": 35,
+    "localReferencesValid": true,
+    "offlineHomeAndContact": true,
+    "passed": true
+  },
+  "manualVisualReview": true,
+  "documents": [
+    "docs/restructure-2026-11-26/English-Phase1-Reference.md",
+    "docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md"
+  ],
+  "boundaries": [
+    "Ops is in internal use and validation; no public signup, trial or purchase.",
+    "AI deployment services for Vietnamese law firms may be assessed and separately scoped.",
+    "Clients currently start with a lawyer; direct website question intake is future work.",
+    "No Ops business-function audit or real email send was performed.",
+    "No claims about search gains, client growth or quantified cost savings."
+  ],
+  "preExistingChanges": "retained",
+  "revision": "local-deployment-international-examples-and-bilingual-youtube-plan",
+  "ownerConfirmed": [
+    "Ops implemented in a Vietnamese law firm",
+    "Workflows customized for firms and their clients",
+    "Leading LLM connections",
+    "On-premises Ops deployment available as a project option"
+  ],
+  "youtube": {
+    "en": "planned-url-not-provided",
+    "vi": "planned-url-not-provided",
+    "noPlaceholderLinks": true
+  },
+  "industryExamples": {
+    "providers": [
+      "Lawhive",
+      "Norm Law"
+    ],
+    "independent": true,
+    "officialSourcesRechecked": "2026-11-26"
+  }
+}

@@ -34,9 +34,9 @@ test("renders all English and Vietnamese routes", async () => {
 
 test("homepage carries approved positioning and CTAs", async () => {
   const app = await worker(); const response = await fetchRoute(app, "/"); const html = await response.text();
-  assert.match(html, /AI enhanced Legal counselor for your business in Vietnam/);
-  assert.match(html, /Discuss your legal needs in Vietnam/);
-  assert.match(html, /Explore AI-enhanced legal workflows/);
+  assert.match(html, /AI-powered legal support for your business in Vietnam/);
+  assert.match(html, /Discuss your legal needs/);
+  assert.match(html, /How our service works/);
   assert.match(html, /Core CFO\/COO Leadership/);
   assert.match(html, /U\.S\. CPA \(AICPA\)/);
   assert.doesNotMatch(html, /15 years|two foreign lawyers|two Vietnamese lawyers/i);
@@ -56,7 +56,7 @@ test("AI FDE and training columns are published in English and Vietnamese", asyn
   const app = await worker();
   const fde = await (await fetchRoute(app, "/ai-forward-deployment")).text();
   assert.match(fde, /AI FDE for legal and professional workflows/);
-  assert.match(fde, /internal law-firm testing/);
+  assert.match(fde, /internal law-firm use and validation/);
   assert.match(fde, /Legal FDE field notes/);
   const training = await (await fetchRoute(app, "/ai-training")).text();
   assert.match(training, /AI training for legal teams/);
