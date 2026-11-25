@@ -4,12 +4,22 @@
 
 ## 定位与发布目标
 
-- 主站：[vietnamlawyer.ai](https://vietnamlawyer.ai/)，英文面向欧美客户的越南业务法律服务，律师主导、AI提升效率及成本控制。第一阶段本地预览使用 **AI-powered legal support for your business in Vietnam**；此前已发布主题作为历史记录保留，正式站尚未发布本轮改版。
+- 主站：[vietnamlawyer.ai](https://vietnamlawyer.ai/)，英文面向欧美客户的越南业务法律服务，律师主导、AI提升效率及成本控制。第一阶段正式首页使用 **AI-powered legal support for your business in Vietnam**；2026-11-26已获审核并发布，旧主题保留为历史记录。
 - 刘锋律师使用 Franc Liu，保留经确认的律师、合伙人、USC学历及财务运营经历。AI支持法律工作，法律判断、资料核验和责任仍由专业人员承担。2026-11-26用户确认ops上线；其公开入口为受保护登录页，不能将上线等同于已开放注册或公众销售。内部测试表述须按具体功能与发布范围更新。
 - 越南语入口：[vietnamlawyer.ai/vi](https://vietnamlawyer.ai/vi)。优先越南律所的运营AI Agent及deployment服务，保留企业法务等方案路径与客户数据自主控制要求。寻找中国律师、律所服务及中国工作签证资料仅为辅助分流。具体数据控制能力以实际方案和验证结果为准。
-- 实际托管：Sites 项目 `appgprj_6a78beb162d8819199a491108252fe92`；本次从其现有第4版源码继续。GitHub对应 `maplelaja/franc-liu-website`，旧主分支为 `2ebbfce2906eef9ad07f260e48f65658eb796020`，位于现有Sites源码历史内。另一个同名用途的 `vietnamlawyer-ai` 仓库为空，本批次不向其重复发布。
+- 实际托管：Sites 项目 `appgprj_6a78beb162d8819199a491108252fe92`；本轮从既有第7版源码继续，现已发布第8版；此前第4版为历史起点。GitHub对应 `maplelaja/franc-liu-website`，旧主分支为 `2ebbfce2906eef9ad07f260e48f65658eb796020`，位于现有Sites源码历史内。另一个同名用途的 `vietnamlawyer-ai` 仓库为空，本批次不向其重复发布。
 
-### 2026-11-26第一阶段改版：当前状态为本地预览待审核
+### 2026-11-26第一阶段：正式发布与验收
+
+2026-11-26（Asia/Saigon）：用户审核认可并明确授权后，英语版和越南语版已正式发布。Sites第8版，发布源码提交`bb5bb140612c1507bd06e77e8702757a74f8b440`，部署`appgdep_6b0721b0e7b88191a60d84385337bb8d`成功。正式域名34页均返回200，标题和摘要各34个且唯一，语言、canonical、内链及锚点检查通过；12个重点页面×4种宽度共48组布局、手机自动可访问性及脚本检查通过。英越桌面各6个导航逐项点击、双向语言切换、手机联系入口、菜单键盘操作、首页主按钮至对应联系锚点、三类邮件收件人／主题／正文以及无JavaScript读取检查通过。未真实发送邮件。
+
+- [英语首页](https://vietnamlawyer.ai/)与[越南语首页](https://vietnamlawyer.ai/vi)已上线；英语Lawhive／Norm Law独立案例、越南律所实施及流程定制／LLM／本地部署服务，以及双语YouTube规划均按审核版本呈现。频道URL仍待提供，无虚构可点击链接。
+- Sites版本：`appgprj_6a78beb162d8819199a491108252fe92~appgver_e088ec28a58c8191ac6360168f6edb95`。平台发布地址：https://franc-liu-vietnam-ai.kh-ng-gian-l-0084.chatgpt.site。正式域名为https://vietnamlawyer.ai。
+- 发布源码已推送[GitHub实现提交](https://github.com/maplelaja/franc-liu-website/commit/bb5bb140612c1507bd06e77e8702757a74f8b440)；后续记录提交仅更新文档和验收证据，不改变该生产构建。
+- [正式验收证据](docs/phase-one-production-2026-11-26.json)、[英语持续参照](docs/restructure-2026-11-26/English-Phase1-Reference.md)、[越南语持续参照](docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md)。AGENTS.md、两站POSITIONING.md及SEO记录同步当前状态。
+- 本次没有登录Ops审计、真实发送邮件、公开Ops注册或接入客户自动提问；未修改律所网站页面。没有GSC／GA4或搜索效果新证据。
+
+### 2026-11-26第一阶段改版：发布前预览记录（历史）
 
 **本轮补充完善：** 用户进一步确认Ops已在越南本土律所实施，服务可包括按律所及其客户要求定制流程、知名LLM接入和Ops本地部署。已将这些能力补充到越南语首页、Ops／部署说明、接洽提示，以及英越数据治理说明；明确应用本地部署与LLM离线推理分别说明，具体配置按项目确认。此前“仅内部验证”是开放阶段，不等于尚未实施。
 

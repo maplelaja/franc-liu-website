@@ -1,0 +1,254 @@
+{
+  "localDate": "2026-11-26",
+  "timezone": "Asia/Saigon",
+  "status": "published-and-production-verified",
+  "domain": "https://vietnamlawyer.ai",
+  "implementationCommit": "bb5bb140612c1507bd06e77e8702757a74f8b440",
+  "sitesVersion": 8,
+  "deployment": {
+    "id": "appgdep_6b0721b0e7b88191a60d84385337bb8d",
+    "project_id": "appgprj_6a78beb162d8819199a491108252fe92",
+    "title": "Franc Liu — AI enhanced Legal counselor for your business in Vietnam",
+    "version_id": "appgprj_6a78beb162d8819199a491108252fe92~appgver_e088ec28a58c8191ac6360168f6edb95",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://franc-liu-vietnam-ai.kh-ng-gian-l-0084.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6a78beb162d8819199a491108252fe92",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-25T17:58:20.738510+00:00"
+  },
+  "browser": {
+    "base": "https://vietnamlawyer.ai",
+    "checkedAt": "2026-11-25T17:59:02.985Z",
+    "routes": [
+      {
+        "route": "/",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/contact",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": true,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/lien-he",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": true,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/legal-services",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/how-it-works",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/scope-and-fees",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/legal-fde",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/trien-khai-ai-cong-ty-luat",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/quan-tri-du-lieu-ai",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      },
+      {
+        "route": "/vi/dao-tao-ai",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "keyboardMenu": true,
+        "emailTemplates": false,
+        "axeViolations": 0,
+        "scriptErrors": 0
+      }
+    ],
+    "screenshots": [
+      "en-home-1440.png",
+      "en-home-390.png",
+      "vi-home-1440.png",
+      "vi-home-390.png"
+    ],
+    "errors": [],
+    "navigation": [
+      {
+        "home": "/",
+        "desktopLinks": [
+          "/legal-services",
+          "/how-it-works",
+          "/scope-and-fees",
+          "/legal-fde",
+          "/about-franc-liu",
+          "/contact"
+        ],
+        "languageSwitch": true,
+        "mobileContact": true,
+        "correctEmailRecipient": true
+      },
+      {
+        "home": "/vi",
+        "desktopLinks": [
+          "/vi/legal-fde",
+          "/vi/trien-khai-ai-cong-ty-luat",
+          "/vi/quan-tri-du-lieu-ai",
+          "/vi/dao-tao-ai",
+          "/vi/gioi-thieu-franc-liu",
+          "/vi/lien-he"
+        ],
+        "languageSwitch": true,
+        "mobileContact": true,
+        "correctEmailRecipient": true
+      }
+    ],
+    "passed": true
+  },
+  "crawl": {
+    "base": "https://vietnamlawyer.ai",
+    "checkedAt": "2026-11-25T17:59:03.619Z",
+    "pages": 34,
+    "uniqueTitles": 34,
+    "uniqueDescriptions": 34,
+    "internalLinksAndAnchors": true,
+    "errors": [],
+    "passed": true
+  },
+  "github": {
+    "repository": "https://github.com/maplelaja/franc-liu-website",
+    "branch": "main",
+    "implementationPushed": true,
+    "implementationCommit": "bb5bb140612c1507bd06e77e8702757a74f8b440"
+  },
+  "scope": [
+    "English and Vietnamese homepages",
+    "desktop and mobile navigation",
+    "contact routing and mailto drafts",
+    "law-firm deployment services",
+    "independent international examples",
+    "planned bilingual YouTube channels"
+  ],
+  "limits": [
+    "No email was sent; mailto recipient, subject and body were checked.",
+    "Ops internal functionality was not audited.",
+    "YouTube channel URLs remain pending.",
+    "No production website changes to vietnamlawyers.ai.",
+    "No new GSC/GA4 performance evidence."
+  ]
+}
