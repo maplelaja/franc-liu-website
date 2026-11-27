@@ -8,7 +8,7 @@
 - 检查源码、锁文件、公开图片、14项回归及发布证据；修正README的旧定位／模板说明，将npm test从仅执行一个文件改为运行全部测试文件。应用页面与生产实现未改动。
 - 整理[建设与验收归档](docs/workspace-history/README.md)，保留脚本、报告、日志和代表性截图，记录SHA-256。修正文档对仓库外工作区的依赖，独立克隆可读取核心资料。
 - 本轮不重新发布网站，生产仍为2026-11-26 Sites第8版。GitHub／Gitee同步、网站发布、搜索效果分别记录；无GSC／GA4新数据。
-- [本轮检查证据](docs/repository-sync-2026-11-27/validation.json)。本轮构建、TypeScript和14项回归通过；28份归档哈希、7份Markdown中41个本地链接检查通过。具体同步结果见后续条目。
+- [本轮检查证据](docs/repository-sync-2026-11-27/validation.json)。本轮构建、TypeScript和14项回归通过；28份归档哈希、7份Markdown中41个本地链接检查通过。交付提交`6ccb387dfc469cdb45cf40d9164841c71d6df7f5`已推送GitHub与Gitee main，并通过两端git ls-remote核对一致；Gitee首次初始化保留全部已有历史，未强制推送。本条为随后记录结果的文档更新，不改变生产版本。
 
 ## 定位与发布目标
 

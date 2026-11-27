@@ -1,7 +1,7 @@
 {
   "date": "2026-11-27",
   "timezone": "Asia/Saigon",
-  "status": "checks-passed-ready-to-sync",
+  "status": "checks-passed-delivery-synchronized",
   "sourceBaseline": "3999ff5106600ddd974da4d4f33e5731276cc906",
   "productionImplementation": "bb5bb140612c1507bd06e77e8702757a74f8b440",
   "productionSitesVersion": 8,
@@ -44,5 +44,13 @@
     "No new browser audit; prior 2026-11-26 production evidence retained.",
     "No new GSC/GA4 data.",
     "No website redeployment."
-  ]
+  ],
+  "synchronization": {
+    "deliveryCommit": "6ccb387dfc469cdb45cf40d9164841c71d6df7f5",
+    "githubMain": "6ccb387dfc469cdb45cf40d9164841c71d6df7f5",
+    "giteeMain": "6ccb387dfc469cdb45cf40d9164841c71d6df7f5",
+    "verifiedBy": "git ls-remote on both repositories",
+    "forcePush": false,
+    "note": "This verification records the delivery commit; the following documentation commit only records the result."
+  }
 }
