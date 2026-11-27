@@ -12,3 +12,5 @@
 - 区分定位文档更新、页面实现、生产发布及搜索效果。每次工作更新SEO.md中的实际状态与证据；没有GSC/GA4数据时不推断收益。
 - 修改前核对仓库与实际域名；保留用户未提交的改动，不以语言版本之名机械互译整站。
 
+
+- 2026-11-27源码交付：个人站GitHub为maplelaja/franc-liu-website，Gitee为SynergyConsulting/AI_lawfirm_website，均使用main。同步前核对远端历史，正常推送后比较提交；不得把同步当生产部署。历史脚本位于docs/workspace-history，运行前按当前环境复核，不直接重跑一次性改写脚本。

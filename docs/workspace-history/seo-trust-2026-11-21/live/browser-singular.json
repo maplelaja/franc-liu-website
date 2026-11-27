@@ -1,0 +1,190 @@
+{
+  "phase": "live",
+  "checkedAt": "2026-11-22T12:44:54.985Z",
+  "pages": [
+    {
+      "site": "singular",
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/usc-alumni-vietnam",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/cuu-sinh-vien-usc-viet-nam",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": []
+    }
+  ],
+  "interactions": [
+    {
+      "site": "singular",
+      "escape": true,
+      "closed": true
+    },
+    {
+      "site": "singular",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 18,
+      "tables": 0
+    },
+    {
+      "site": "singular",
+      "nojsRoute": "/usc-alumni-vietnam",
+      "h1": 1,
+      "links": 4,
+      "tables": 0
+    }
+  ],
+  "passed": true
+}

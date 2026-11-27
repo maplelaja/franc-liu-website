@@ -1,6 +1,14 @@
 # vietnamlawyer.ai SEO 与内容执行记录
 
-更新日期：2026-11-26（Asia/Saigon）。这是个人网站的维护记录；律所网站 vietnamlawyers.ai 的历史和本批次完整记录在 [HNQD-website/SEO.md](https://github.com/maplelaja/HNQD-website/blob/main/SEO.md)。不把部署成功解释为排名或流量提升。
+更新日期：2026-11-27（Asia/Saigon）。这是个人网站的维护记录；律所网站 vietnamlawyers.ai 的历史和本批次完整记录在 [HNQD-website/SEO.md](https://github.com/maplelaja/HNQD-website/blob/main/SEO.md)。不把部署成功解释为排名或流量提升。
+
+## 2026-11-27：个人网站代码、文档检查与双平台同步
+
+- 同步目标为[GitHub主仓库](https://github.com/maplelaja/franc-liu-website)与用户指定的[Gitee仓库](https://gitee.com/SynergyConsulting/AI_lawfirm_website)。开始时本地与GitHub main均为3999ff5106600ddd974da4d4f33e5731276cc906；Gitee读取成功且没有分支，按空仓库初始化main，保留现有完整Git历史。
+- 检查源码、锁文件、公开图片、14项回归及发布证据；修正README的旧定位／模板说明，将npm test从仅执行一个文件改为运行全部测试文件。应用页面与生产实现未改动。
+- 整理[建设与验收归档](docs/workspace-history/README.md)，保留脚本、报告、日志和代表性截图，记录SHA-256。修正文档对仓库外工作区的依赖，独立克隆可读取核心资料。
+- 本轮不重新发布网站，生产仍为2026-11-26 Sites第8版。GitHub／Gitee同步、网站发布、搜索效果分别记录；无GSC／GA4新数据。
+- [本轮检查证据](docs/repository-sync-2026-11-27/validation.json)。本轮构建、TypeScript和14项回归通过；28份归档哈希、7份Markdown中41个本地链接检查通过。具体同步结果见后续条目。
 
 ## 定位与发布目标
 
@@ -33,7 +41,7 @@
 - 联系页按法律需求、律所部署、企业法务三类分流，英越各自优先对应受众；按钮到实际锚点，邮件预填主题及概况模板。按钮打开用户邮件应用，不自动发送，不伪装成已接入Ops的在线提问功能。
 - 两个首页、联系页和新服务入口同步标题、摘要、社交信息及英越1200×630分享图片。保留独立canonical、服务端语言与实际译本关系；不将不同受众首页互标为等价译本。仅本轮改动页面的sitemap日期更新。
 - 网站构建、TypeScript及14项回归通过。34页SEO／内链／锚点检查通过，标题和摘要分别唯一；12页×4宽度共48组布局检查通过，手机宽度axe自动检查无违规，未发现页面脚本错误。手机菜单键盘、Escape与焦点返回、主页按钮到各自联系锚点、三类预填邮件及无JavaScript首页／菜单检查通过。最终英越桌面和手机截图已人工查看，图片加载正常。
-- 预览：http://127.0.0.1:3007/ 与 http://127.0.0.1:3007/vi；[离线审核入口](../../phase-one-2026-11-26/review-site/start.html)。离线快照覆盖34页并保留样式、图片、语言导航和邮件链接；它是移除应用脚本的静态审核材料，交互验收以本机预览为准。
+- 预览：http://127.0.0.1:3007/ 与 http://127.0.0.1:3007/vi；[已归档审核证据](docs/workspace-history/README.md)。离线快照覆盖34页并保留样式、图片、语言导航和邮件链接；它是移除应用脚本的静态审核材料，交互验收以本机预览为准。
 - 持续执行参照分别保存为[英语版](docs/restructure-2026-11-26/English-Phase1-Reference.md)和[越南语版](docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md)，包括定位、当前文案、导航、联系路径、页面内容、SEO、验证和后续执行清单。[本轮验收证据](docs/phase-one-validation-2026-11-26.json)。
 - 已同步AGENTS.md及两份POSITIONING.md中的最新定位和部署服务口径。原有未提交修改保留。**本轮未部署生产、未保存Sites新版本、未提交或推送GitHub**；用户要求先预览审核。未登录Ops验证业务功能，未提供开放注册／购买，不宣称量化节省、排名或咨询增长，也未改变GSC／GA4状态。
 

@@ -1,0 +1,3 @@
+# Preserve archived evidence bytes so SHA-256 checks also pass after cloning.
+# Historical logs/scripts intentionally retain their original whitespace.
+docs/workspace-history/** -text -whitespace

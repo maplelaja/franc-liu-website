@@ -1,0 +1,15 @@
+{
+  "id": "appgdep_6b0721b0e7b88191a60d84385337bb8d",
+  "project_id": "appgprj_6a78beb162d8819199a491108252fe92",
+  "title": "Franc Liu — AI enhanced Legal counselor for your business in Vietnam",
+  "version_id": "appgprj_6a78beb162d8819199a491108252fe92~appgver_e088ec28a58c8191ac6360168f6edb95",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://franc-liu-vietnam-ai.kh-ng-gian-l-0084.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "site---6a78beb162d8819199a491108252fe92",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-11-25T17:58:20.738510+00:00"
+}

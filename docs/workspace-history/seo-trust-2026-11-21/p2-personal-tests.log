@@ -1,0 +1,19 @@
+✔ both contact pages offer a direct email without requiring a social account (216.4528ms)
+✔ all detail pages have matching breadcrumb schema and working section links (355.3672ms)
+✔ renders all English and Vietnamese routes (650.4931ms)
+✔ homepage carries approved positioning and CTAs (50.607ms)
+✔ AI and credentials pages contain production proof (60.1886ms)
+✔ AI FDE and training columns are published in English and Vietnamese (68.4245ms)
+✔ page titles contain one Franc Liu suffix (30.1365ms)
+✔ robots and sitemap use the singular personal domain (16.0678ms)
+✔ all sitemap pages provide correct language, self canonical and social URL (542.3327ms)
+✔ Vietnamese channel points to the law firm and alumni sources remain attributable (76.3789ms)
+✔ new legal-counsel positioning is consistent across metadata and public identity (85.7566ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1012.4656

@@ -1,0 +1,200 @@
+{
+  "base": "https://vietnamlawyer.ai",
+  "checkedAt": "2026-11-25T17:59:02.985Z",
+  "routes": [
+    {
+      "route": "/",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/contact",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": true,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi/lien-he",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": true,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/legal-services",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/how-it-works",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/scope-and-fees",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/legal-fde",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi/legal-fde",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi/trien-khai-ai-cong-ty-luat",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi/quan-tri-du-lieu-ai",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    },
+    {
+      "route": "/vi/dao-tao-ai",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "keyboardMenu": true,
+      "emailTemplates": false,
+      "axeViolations": 0,
+      "scriptErrors": 0
+    }
+  ],
+  "screenshots": [
+    "en-home-1440.png",
+    "en-home-390.png",
+    "vi-home-1440.png",
+    "vi-home-390.png"
+  ],
+  "errors": [],
+  "navigation": [
+    {
+      "home": "/",
+      "desktopLinks": [
+        "/legal-services",
+        "/how-it-works",
+        "/scope-and-fees",
+        "/legal-fde",
+        "/about-franc-liu",
+        "/contact"
+      ],
+      "languageSwitch": true,
+      "mobileContact": true,
+      "correctEmailRecipient": true
+    },
+    {
+      "home": "/vi",
+      "desktopLinks": [
+        "/vi/legal-fde",
+        "/vi/trien-khai-ai-cong-ty-luat",
+        "/vi/quan-tri-du-lieu-ai",
+        "/vi/dao-tao-ai",
+        "/vi/gioi-thieu-franc-liu",
+        "/vi/lien-he"
+      ],
+      "languageSwitch": true,
+      "mobileContact": true,
+      "correctEmailRecipient": true
+    }
+  ],
+  "passed": true
+}

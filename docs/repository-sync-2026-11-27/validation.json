@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Saigon",
+  "status": "checks-passed-ready-to-sync",
+  "sourceBaseline": "3999ff5106600ddd974da4d4f33e5731276cc906",
+  "productionImplementation": "bb5bb140612c1507bd06e77e8702757a74f8b440",
+  "productionSitesVersion": 8,
+  "productionRedeployed": false,
+  "runtimeFilesUnchanged": true,
+  "build": "passed",
+  "typescript": "passed",
+  "regression": {
+    "passed": 14,
+    "failed": 0,
+    "command": "node --test tests/*.test.mjs"
+  },
+  "documentation": {
+    "archiveHashes": 28,
+    "markdownFiles": 7,
+    "localLinks": 41,
+    "passed": true
+  },
+  "positioningIdentical": true,
+  "screening": {
+    "files": 93,
+    "knownCredentialPatterns": 0,
+    "excludedRuntimePaths": 0,
+    "scope": "Filename and known credential-format check, not a comprehensive secret audit"
+  },
+  "repositories": {
+    "github": "https://github.com/maplelaja/franc-liu-website",
+    "gitee": "https://gitee.com/SynergyConsulting/AI_lawfirm_website",
+    "branch": "main",
+    "giteeInitialState": "No refs returned by successful git ls-remote"
+  },
+  "changes": [
+    "README updated to approved positioning and actual maintenance commands",
+    "npm test includes all test files",
+    "28 historical artifacts archived with SHA-256 and byte-preserving Git attributes",
+    "Core Markdown links resolve inside the repository",
+    "SEO and both language reference documents updated"
+  ],
+  "limits": [
+    "No new browser audit; prior 2026-11-26 production evidence retained.",
+    "No new GSC/GA4 data.",
+    "No website redeployment."
+  ]
+}

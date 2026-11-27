@@ -1,0 +1,17 @@
+✔ renders all English and Vietnamese routes (663.9268ms)
+✔ homepage carries approved positioning and CTAs (33.7767ms)
+✔ AI and credentials pages contain production proof (47.7005ms)
+✔ AI FDE and training columns are published in English and Vietnamese (86.8928ms)
+✔ page titles contain one Franc Liu suffix (37.9191ms)
+✔ robots and sitemap use the singular personal domain (12.4715ms)
+✔ all sitemap pages provide correct language, self canonical and social URL (594.961ms)
+✔ Vietnamese channel points to the law firm and alumni sources remain attributable (75.5853ms)
+✔ new legal-counsel positioning is consistent across metadata and public identity (108.9166ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1055.3173

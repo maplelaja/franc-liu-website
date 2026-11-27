@@ -1,110 +1,64 @@
 # vietnamlawyer.ai — Franc Liu
 
-## 当前定位与维护入口
+个人网站完整源码与维护文档。正式站：[英语](https://vietnamlawyer.ai/) · [越南语](https://vietnamlawyer.ai/vi)。
 
-英文面向欧美客户，主题为 **AI enhanced legal counselor for your business in Vietnam**。越南语面向需要AI增强法律顾问解决方案的客户，强调客户可以自主控制数据；律所链接作为辅助分流。
+## 定位与维护入口
 
-2026-11-22用户确认的完整要求见 [POSITIONING.md](POSITIONING.md)。开始任何维护前阅读 [AGENTS.md](AGENTS.md)，实施和发布状态见 [SEO.md](SEO.md)。以下保留原有技术说明；原模板描述不构成业务定位或功能已经启用的证明。
+- 英语面向欧美客户的越南业务法律服务，律师主导，AI辅助提高效率与控制成本。
+- 越南语优先面向越南律所的运营AI Agent及部署服务，保留企业法务需求与客户数据自主控制。
+- Ops已在越南本土律所实施，目前内部使用和验证；可按律所及其客户要求定制流程、接入知名LLM或提供Ops本地部署。具体配置按项目约定，应用本地部署不等于模型全部离线。
+- 网站提供联系律师和部署需求接洽入口；客户问题自动接入Ops及双语YouTube频道仍为后续规划。
 
----
+维护前阅读[AGENTS.md](AGENTS.md)、[POSITIONING.md](POSITIONING.md)和[SEO.md](SEO.md)。
 
-# vinext-starter
+| 文档 | 用途 |
+| --- | --- |
+| [英语持续优化参照](docs/restructure-2026-11-26/English-Phase1-Reference.md) | 英语文案、导航、联系路径及后续工作 |
+| [越南语持续优化参照](docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md) | 律所部署、数据控制及后续工作 |
+| [正式发布验收](docs/phase-one-production-2026-11-26.json) | Sites第8版和正式域名检查 |
+| [建设与验收归档](docs/workspace-history/README.md) | 实现脚本、报告与代表性截图 |
+| [本轮仓库检查](docs/repository-sync-2026-11-27/validation.json) | 构建、回归、文档及归档检查 |
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+## 仓库与同步
 
-## Prerequisites
+- GitHub：[maplelaja/franc-liu-website](https://github.com/maplelaja/franc-liu-website)，主分支`main`。
+- Gitee：[SynergyConsulting/AI_lawfirm_website](https://gitee.com/SynergyConsulting/AI_lawfirm_website)，同步分支`main`。
+- 律所站`vietnamlawyers.ai`由[HNQD-website](https://github.com/maplelaja/HNQD-website)独立维护。
 
-- Node.js `>=22.13.0`
+同步前核对远端分支，保留已有历史；正常推送后核对两端提交一致。源码同步不等于部署。`.openai/hosting.json`保留既有Sites项目身份，不因新增Gitee仓库创建新站。
 
-## Quick Start
+## 本地运行和检查
 
-```bash
-npm install
+需要Node.js >=22.13.0及npm。按锁文件安装：
+
+```sh
+npm ci
 npm run dev
-npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
+完整检查：
 
-## Included Shape
-
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
-
-## Workspace Auth Headers
-
-Signed-in visitors receive both `oai-authenticated-user-id` and `oai-authenticated-user-email`. Private Sites require every visitor to sign in; public Sites may also have anonymous visitors, for whom neither header is present.
-
-The user ID is stable for the same user on the same Site and different across Sites. Email and name are intended for display or contact purposes.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const userId = requestHeaders.get("oai-authenticated-user-id");
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
+```sh
+npm test
+npx tsc --noEmit
+node scripts/check-repository-docs.mjs
 ```
 
-## Optional Dispatch-Owned ChatGPT Sign-In
+`npm test`先构建，再运行`tests/*.test.mjs`全部14项回归，覆盖英越页面、联系分流、SEO和阶段边界。`npm run build`可单独构建，`npm run start`运行构建结果。不要提交依赖缓存、构建产物、凭据或客户资料。
 
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
+## 文件分工
 
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
+- `app/phase-one.ts`：英越首页、导航、服务及联系文案，行业案例和YouTube配置。
+- `app/home-content.tsx`、`app/site-pages.tsx`、`app/globals.css`：页面展示、导航与样式。
+- `app/content.ts`：原有内容及第一阶段覆盖配置，修改时检查实际生效值。
+- `app/seo.ts`、`app/layout.tsx`、`app/sitemap.ts`、`app/robots.ts`：元数据、结构化数据及抓取入口。
+- `public/`：公开照片、分享图片及图标；`tests/`：回归测试。
+- `worker/`、`build/`、`vite.config.ts`：Vinext／Cloudflare Worker构建与托管接入。
+- `db/`、`examples/d1/`及`app/chatgpt-auth.ts`：可选基础能力，不代表已启用数据库、公开Ops账号或客户自动提问。
+- `docs/`：持续执行参照及验收材料；历史脚本含原工作区路径，不直接重跑。
 
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
+## 当前发布与边界
 
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
+生产为2026-11-26发布的Sites第8版，英越34页；本次2026-11-27整理没有重新部署。邮件按钮打开预填草稿，不自动发送。Ops内部功能未由网站验收独立审计。
 
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
-
-## Useful Commands
-
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
-- `npm run db:generate`: generate Drizzle migrations after schema changes
-
-## Learn More
-
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+第三方案例不构成本站合作或背书；模型配置、数据保留、安全能力和量化效果须有证据。频道URL未确认前保持待上线。无GSC／GA4新数据，不把代码同步写成SEO效果提升。

@@ -399,3 +399,7 @@ Luật sư trao đổi và phân tích ban đầu trước khi đưa công việ
 ## 11. 维护规则
 
 后续工作先读AGENTS.md、POSITIONING.md和SEO.md。更新本文时记录变更、证据、测试和发布状态；用户确认方向、页面实现、正式发布、搜索效果分别记录。部署服务能力与Ops可用范围分开维护。本地部署、流程定制和知名LLM接入已获所有者确认，可作为方案选项介绍；不要扩写为所有模型均本地运行、零留存、不训练、绝不出境或未确认的安全认证。后续优化保留本文的最新方案和双语频道执行清单。
+
+## 12. 2026-11-27仓库维护与同步
+
+本执行参照随完整源码同步到[GitHub](https://github.com/maplelaja/franc-liu-website)与[Gitee](https://gitee.com/SynergyConsulting/AI_lawfirm_website)。[历史验收材料](../workspace-history/README.md)已纳入仓库，当前上线与同步证据见[SEO记录](../../SEO.md)。本次整理不改变已审核文案、Ops开放范围或生产版本；YouTube频道地址仍待确认。

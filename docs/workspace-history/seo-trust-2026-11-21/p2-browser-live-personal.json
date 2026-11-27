@@ -1,0 +1,114 @@
+{
+  "phase": "live",
+  "checkedAt": "2026-11-25T08:38:16.154Z",
+  "passed": true,
+  "pages": 8,
+  "layouts": 32,
+  "noScript": true,
+  "records": [
+    {
+      "site": "personal",
+      "route": "/",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/vi",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/contact",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": true,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/vi/lien-he",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": true,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/legal-fde",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": true,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/vi/legal-fde",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": true,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/vi/quan-tri-du-lieu-ai",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": true,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "site": "personal",
+      "route": "/vietnam-expansion",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "tocChecked": false,
+      "errors": [],
+      "violations": []
+    }
+  ]
+}
